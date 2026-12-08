@@ -1,0 +1,1099 @@
+Order_ID,Order_Date,State,City,Customer_ID,Category,Sales_INR,Profit_INR,Quantity
+ORD1001,2025-01-01,Tamil Nadu,Chennai,C00120,Furniture,20502.47,3722.82,2
+ORD1002,2025-01-01,Tamil Nadu,Chennai,C00015,Home & Lifestyle,17098.86,3347.45,4
+ORD1003,2025-01-01,Tamil Nadu,Chennai,C00020,Furniture,21207.38,4629.2,6
+ORD1004,2025-01-01,Tamil Nadu,Chennai,C00100,Home & Lifestyle,18955.72,2016.1,1
+ORD1005,2025-01-01,Tamil Nadu,Chennai,C00086,Technology,21202.19,3626.98,2
+ORD1006,2025-02-01,Tamil Nadu,Chennai,C00109,Home & Lifestyle,9722.02,1891.34,3
+ORD1007,2025-02-01,Tamil Nadu,Chennai,C00118,Furniture,11498.6,1088.76,2
+ORD1008,2025-02-01,Tamil Nadu,Chennai,C00116,Office Supplies,8861.42,1082.26,5
+ORD1009,2025-02-01,Tamil Nadu,Chennai,C00141,Furniture,14107.32,1280.77,3
+ORD1010,2025-02-01,Tamil Nadu,Chennai,C00107,Technology,12472.86,1745.51,4
+ORD1011,2025-02-01,Tamil Nadu,Chennai,C00025,Office Supplies,12105.78,2459.43,6
+ORD1012,2025-02-01,Tamil Nadu,Chennai,C00068,Furniture,10997.19,1970.69,6
+ORD1013,2025-02-01,Tamil Nadu,Chennai,C00099,Technology,10480.9,2053.29,1
+ORD1014,2025-03-01,Tamil Nadu,Chennai,C00104,Office Supplies,9157.79,1313.47,4
+ORD1015,2025-03-01,Tamil Nadu,Chennai,C00089,Technology,15357.72,2717.46,5
+ORD1016,2025-03-01,Tamil Nadu,Chennai,C00074,Office Supplies,9105.81,1562.15,4
+ORD1017,2025-03-01,Tamil Nadu,Chennai,C00086,Office Supplies,12960.6,971.15,3
+ORD1018,2025-03-01,Tamil Nadu,Chennai,C00068,Technology,9596.38,1982.08,1
+ORD1019,2025-03-01,Tamil Nadu,Chennai,C00037,Technology,11948.63,1397.69,4
+ORD1020,2025-03-01,Tamil Nadu,Chennai,C00103,Office Supplies,10791.68,1902.47,3
+ORD1021,2025-03-01,Tamil Nadu,Chennai,C00063,Home & Lifestyle,7988.42,588.22,1
+ORD1022,2025-04-01,Tamil Nadu,Chennai,C00120,Furniture,13833.93,2077.4,6
+ORD1023,2025-04-01,Tamil Nadu,Chennai,C00146,Office Supplies,20037.44,2624.17,2
+ORD1024,2025-04-01,Tamil Nadu,Chennai,C00038,Office Supplies,7175.91,602.95,3
+ORD1025,2025-04-01,Tamil Nadu,Chennai,C00054,Home & Lifestyle,18585.43,3381.68,1
+ORD1026,2025-04-01,Tamil Nadu,Chennai,C00071,Home & Lifestyle,14452.42,2669.4,2
+ORD1027,2025-05-01,Tamil Nadu,Chennai,C00070,Technology,7004.09,1501.79,1
+ORD1028,2025-05-01,Tamil Nadu,Chennai,C00071,Technology,11734.28,1908.88,4
+ORD1029,2025-05-01,Tamil Nadu,Chennai,C00028,Home & Lifestyle,10496.44,1943.04,5
+ORD1030,2025-05-01,Tamil Nadu,Chennai,C00067,Office Supplies,15722.74,2735.37,5
+ORD1031,2025-05-01,Tamil Nadu,Chennai,C00014,Furniture,11001.66,1639.67,2
+ORD1032,2025-05-01,Tamil Nadu,Chennai,C00052,Technology,15249.62,2501.29,6
+ORD1033,2025-05-01,Tamil Nadu,Chennai,C00027,Home & Lifestyle,8918.15,1119.22,5
+ORD1034,2025-05-01,Tamil Nadu,Chennai,C00092,Technology,5224.75,768.92,4
+ORD1035,2025-06-01,Tamil Nadu,Chennai,C00011,Furniture,20205.7,4446.31,1
+ORD1036,2025-06-01,Tamil Nadu,Chennai,C00025,Furniture,11164.68,1373.83,5
+ORD1037,2025-06-01,Tamil Nadu,Chennai,C00085,Furniture,9768.96,1975.35,4
+ORD1038,2025-06-01,Tamil Nadu,Chennai,C00002,Technology,6711.52,586.4,7
+ORD1039,2025-06-01,Tamil Nadu,Chennai,C00104,Furniture,11209.01,2088.45,5
+ORD1040,2025-06-01,Tamil Nadu,Chennai,C00146,Technology,8544.07,912.8,6
+ORD1041,2025-06-01,Tamil Nadu,Chennai,C00037,Office Supplies,17522.27,3552.93,1
+ORD1042,2025-06-01,Tamil Nadu,Chennai,C00072,Furniture,13432.87,1565.56,6
+ORD1043,2025-07-01,Tamil Nadu,Chennai,C00080,Technology,8012.81,771.93,4
+ORD1044,2025-07-01,Tamil Nadu,Chennai,C00007,Furniture,5883.71,1251.28,1
+ORD1045,2025-07-01,Tamil Nadu,Chennai,C00117,Home & Lifestyle,9844.65,1506.4,4
+ORD1046,2025-07-01,Tamil Nadu,Chennai,C00049,Office Supplies,8846.0,1148.08,7
+ORD1047,2025-07-01,Tamil Nadu,Chennai,C00015,Office Supplies,10876.05,2391.54,7
+ORD1048,2025-07-01,Tamil Nadu,Chennai,C00038,Technology,16139.19,1525.56,6
+ORD1049,2025-07-01,Tamil Nadu,Chennai,C00028,Office Supplies,6467.59,773.86,7
+ORD1050,2025-07-01,Tamil Nadu,Chennai,C00121,Home & Lifestyle,10232.5,951.86,7
+ORD1051,2025-08-01,Tamil Nadu,Chennai,C00028,Technology,19920.2,1782.72,2
+ORD1052,2025-08-01,Tamil Nadu,Chennai,C00046,Office Supplies,9737.16,992.84,4
+ORD1053,2025-08-01,Tamil Nadu,Chennai,C00134,Office Supplies,9149.05,832.28,6
+ORD1054,2025-08-01,Tamil Nadu,Chennai,C00068,Home & Lifestyle,13753.21,1624.97,1
+ORD1055,2025-08-01,Tamil Nadu,Chennai,C00021,Office Supplies,23711.11,2746.49,4
+ORD1056,2025-01-01,Tamil Nadu,Coimbatore,C00116,Technology,7445.73,1276.47,6
+ORD1057,2025-01-01,Tamil Nadu,Coimbatore,C00014,Technology,7412.97,1664.93,2
+ORD1058,2025-01-01,Tamil Nadu,Coimbatore,C00075,Home & Lifestyle,6228.97,901.84,5
+ORD1059,2025-01-01,Tamil Nadu,Coimbatore,C00099,Technology,9657.89,1957.74,2
+ORD1060,2025-01-01,Tamil Nadu,Coimbatore,C00100,Technology,6515.36,1087.82,7
+ORD1061,2025-01-01,Tamil Nadu,Coimbatore,C00109,Office Supplies,5673.14,736.77,7
+ORD1062,2025-01-01,Tamil Nadu,Coimbatore,C00054,Office Supplies,2852.62,406.85,4
+ORD1063,2025-01-01,Tamil Nadu,Coimbatore,C00031,Technology,4370.34,876.91,7
+ORD1064,2025-01-01,Tamil Nadu,Coimbatore,C00014,Technology,6043.28,564.37,2
+ORD1065,2025-02-01,Tamil Nadu,Coimbatore,C00040,Technology,8673.89,836.9,3
+ORD1066,2025-02-01,Tamil Nadu,Coimbatore,C00020,Technology,3731.72,273.85,2
+ORD1067,2025-02-01,Tamil Nadu,Coimbatore,C00089,Technology,5613.69,923.92,1
+ORD1068,2025-02-01,Tamil Nadu,Coimbatore,C00065,Furniture,7696.63,1160.07,5
+ORD1069,2025-02-01,Tamil Nadu,Coimbatore,C00093,Home & Lifestyle,7615.65,754.25,7
+ORD1070,2025-02-01,Tamil Nadu,Coimbatore,C00112,Technology,10501.78,1434.56,2
+ORD1071,2025-02-01,Tamil Nadu,Coimbatore,C00036,Furniture,7488.58,646.02,1
+ORD1072,2025-02-01,Tamil Nadu,Coimbatore,C00012,Technology,7991.44,686.13,6
+ORD1073,2025-02-01,Tamil Nadu,Coimbatore,C00105,Home & Lifestyle,4339.01,860.53,6
+ORD1074,2025-03-01,Tamil Nadu,Coimbatore,C00098,Office Supplies,7994.54,731.73,6
+ORD1075,2025-03-01,Tamil Nadu,Coimbatore,C00068,Office Supplies,13201.55,1901.66,6
+ORD1076,2025-03-01,Tamil Nadu,Coimbatore,C00049,Office Supplies,9731.03,898.79,4
+ORD1077,2025-03-01,Tamil Nadu,Coimbatore,C00060,Furniture,13956.94,1797.68,4
+ORD1078,2025-03-01,Tamil Nadu,Coimbatore,C00046,Furniture,8676.09,1559.26,2
+ORD1079,2025-03-01,Tamil Nadu,Coimbatore,C00038,Home & Lifestyle,10577.36,1554.3,6
+ORD1080,2025-03-01,Tamil Nadu,Coimbatore,C00042,Office Supplies,14005.9,2442.83,2
+ORD1081,2025-04-01,Tamil Nadu,Coimbatore,C00070,Office Supplies,5287.4,991.83,4
+ORD1082,2025-04-01,Tamil Nadu,Coimbatore,C00005,Office Supplies,6451.1,1085.72,2
+ORD1083,2025-04-01,Tamil Nadu,Coimbatore,C00080,Office Supplies,8566.96,1882.59,1
+ORD1084,2025-04-01,Tamil Nadu,Coimbatore,C00091,Home & Lifestyle,5698.76,940.23,1
+ORD1085,2025-04-01,Tamil Nadu,Coimbatore,C00056,Office Supplies,4561.09,504.19,6
+ORD1086,2025-04-01,Tamil Nadu,Coimbatore,C00091,Technology,7605.36,1219.84,5
+ORD1087,2025-04-01,Tamil Nadu,Coimbatore,C00001,Furniture,7587.81,1458.59,5
+ORD1088,2025-04-01,Tamil Nadu,Coimbatore,C00116,Furniture,2151.08,471.08,6
+ORD1089,2025-04-01,Tamil Nadu,Coimbatore,C00106,Technology,10278.11,1801.32,1
+ORD1090,2025-05-01,Tamil Nadu,Coimbatore,C00053,Office Supplies,9852.22,1215.59,6
+ORD1091,2025-05-01,Tamil Nadu,Coimbatore,C00113,Office Supplies,8448.39,1083.68,4
+ORD1092,2025-05-01,Tamil Nadu,Coimbatore,C00040,Technology,8740.43,1920.98,4
+ORD1093,2025-05-01,Tamil Nadu,Coimbatore,C00055,Furniture,11577.09,1834.72,7
+ORD1094,2025-05-01,Tamil Nadu,Coimbatore,C00118,Office Supplies,9931.33,1293.23,5
+ORD1095,2025-05-01,Tamil Nadu,Coimbatore,C00124,Office Supplies,9924.7,882.87,2
+ORD1096,2025-05-01,Tamil Nadu,Coimbatore,C00107,Office Supplies,2574.23,422.49,1
+ORD1097,2025-05-01,Tamil Nadu,Coimbatore,C00086,Technology,11133.01,2249.58,4
+ORD1098,2025-06-01,Tamil Nadu,Coimbatore,C00122,Furniture,11847.64,2570.35,4
+ORD1099,2025-06-01,Tamil Nadu,Coimbatore,C00093,Technology,2376.31,500.62,6
+ORD1100,2025-06-01,Tamil Nadu,Coimbatore,C00086,Home & Lifestyle,12751.17,2930.94,2
+ORD1101,2025-06-01,Tamil Nadu,Coimbatore,C00003,Office Supplies,12951.57,2765.49,5
+ORD1102,2025-06-01,Tamil Nadu,Coimbatore,C00108,Technology,9714.67,1887.39,1
+ORD1103,2025-06-01,Tamil Nadu,Coimbatore,C00102,Home & Lifestyle,12128.46,919.17,2
+ORD1104,2025-07-01,Tamil Nadu,Coimbatore,C00001,Technology,4162.02,825.07,7
+ORD1105,2025-07-01,Tamil Nadu,Coimbatore,C00030,Home & Lifestyle,9596.51,1901.59,7
+ORD1106,2025-07-01,Tamil Nadu,Coimbatore,C00116,Office Supplies,16902.1,3449.33,4
+ORD1107,2025-07-01,Tamil Nadu,Coimbatore,C00006,Technology,17994.82,3073.55,1
+ORD1108,2025-07-01,Tamil Nadu,Coimbatore,C00107,Technology,6280.45,633.61,1
+ORD1109,2025-08-01,Tamil Nadu,Coimbatore,C00013,Home & Lifestyle,5572.49,438.67,5
+ORD1110,2025-08-01,Tamil Nadu,Coimbatore,C00009,Technology,9881.81,1813.63,5
+ORD1111,2025-08-01,Tamil Nadu,Coimbatore,C00052,Technology,8494.34,1926.55,2
+ORD1112,2025-08-01,Tamil Nadu,Coimbatore,C00074,Office Supplies,9681.49,1564.39,4
+ORD1113,2025-08-01,Tamil Nadu,Coimbatore,C00056,Home & Lifestyle,9152.63,1487.14,2
+ORD1114,2025-08-01,Tamil Nadu,Coimbatore,C00068,Office Supplies,14172.49,1328.67,5
+ORD1115,2025-01-01,Tamil Nadu,Madurai,C00054,Furniture,12023.89,1071.03,7
+ORD1116,2025-01-01,Tamil Nadu,Madurai,C00015,Technology,9899.44,1370.72,6
+ORD1117,2025-01-01,Tamil Nadu,Madurai,C00065,Office Supplies,8048.06,1089.75,6
+ORD1118,2025-01-01,Tamil Nadu,Madurai,C00023,Office Supplies,4572.07,346.42,3
+ORD1119,2025-01-01,Tamil Nadu,Madurai,C00044,Furniture,9971.7,1611.36,3
+ORD1120,2025-01-01,Tamil Nadu,Madurai,C00060,Office Supplies,6595.12,1150.12,5
+ORD1121,2025-01-01,Tamil Nadu,Madurai,C00034,Office Supplies,9869.35,1372.11,4
+ORD1122,2025-02-01,Tamil Nadu,Madurai,C00056,Office Supplies,9420.58,1995.51,3
+ORD1123,2025-02-01,Tamil Nadu,Madurai,C00014,Office Supplies,6012.88,1190.43,7
+ORD1124,2025-02-01,Tamil Nadu,Madurai,C00026,Home & Lifestyle,7789.37,1594.63,3
+ORD1125,2025-02-01,Tamil Nadu,Madurai,C00087,Furniture,7339.68,716.93,1
+ORD1126,2025-02-01,Tamil Nadu,Madurai,C00077,Office Supplies,5661.83,1145.66,3
+ORD1127,2025-02-01,Tamil Nadu,Madurai,C00075,Furniture,8277.27,1375.14,6
+ORD1128,2025-02-01,Tamil Nadu,Madurai,C00071,Furniture,5220.07,1196.83,1
+ORD1129,2025-02-01,Tamil Nadu,Madurai,C00048,Furniture,7363.3,1346.49,6
+ORD1130,2025-03-01,Tamil Nadu,Madurai,C00041,Office Supplies,6192.04,640.56,6
+ORD1131,2025-03-01,Tamil Nadu,Madurai,C00056,Technology,4912.21,1001.15,7
+ORD1132,2025-03-01,Tamil Nadu,Madurai,C00104,Office Supplies,4488.65,1025.44,5
+ORD1133,2025-03-01,Tamil Nadu,Madurai,C00015,Furniture,5434.61,450.03,6
+ORD1134,2025-03-01,Tamil Nadu,Madurai,C00080,Furniture,9700.03,912.85,3
+ORD1135,2025-03-01,Tamil Nadu,Madurai,C00019,Home & Lifestyle,7336.21,786.86,2
+ORD1136,2025-03-01,Tamil Nadu,Madurai,C00031,Furniture,8814.1,1312.65,1
+ORD1137,2025-03-01,Tamil Nadu,Madurai,C00009,Technology,4619.26,794.58,4
+ORD1138,2025-04-01,Tamil Nadu,Madurai,C00043,Office Supplies,6807.2,875.8,5
+ORD1139,2025-04-01,Tamil Nadu,Madurai,C00079,Furniture,7193.21,1058.92,4
+ORD1140,2025-04-01,Tamil Nadu,Madurai,C00056,Home & Lifestyle,6189.92,1334.1,6
+ORD1141,2025-04-01,Tamil Nadu,Madurai,C00033,Home & Lifestyle,3730.5,558.87,5
+ORD1142,2025-04-01,Tamil Nadu,Madurai,C00090,Technology,6224.8,1349.38,4
+ORD1143,2025-04-01,Tamil Nadu,Madurai,C00067,Technology,8287.89,834.23,5
+ORD1144,2025-04-01,Tamil Nadu,Madurai,C00028,Home & Lifestyle,7540.41,898.86,1
+ORD1145,2025-04-01,Tamil Nadu,Madurai,C00015,Technology,6931.83,1264.96,5
+ORD1146,2025-05-01,Tamil Nadu,Madurai,C00067,Home & Lifestyle,10530.74,1541.71,7
+ORD1147,2025-05-01,Tamil Nadu,Madurai,C00080,Home & Lifestyle,1433.05,321.17,5
+ORD1148,2025-05-01,Tamil Nadu,Madurai,C00083,Home & Lifestyle,9020.68,1688.55,6
+ORD1149,2025-05-01,Tamil Nadu,Madurai,C00047,Office Supplies,7857.52,1769.28,1
+ORD1150,2025-05-01,Tamil Nadu,Madurai,C00104,Furniture,11708.87,2224.65,5
+ORD1151,2025-05-01,Tamil Nadu,Madurai,C00037,Technology,4174.55,811.43,7
+ORD1152,2025-05-01,Tamil Nadu,Madurai,C00052,Home & Lifestyle,7872.6,1782.88,2
+ORD1153,2025-06-01,Tamil Nadu,Madurai,C00008,Technology,5761.57,1142.69,6
+ORD1154,2025-06-01,Tamil Nadu,Madurai,C00028,Home & Lifestyle,8373.96,1085.54,7
+ORD1155,2025-06-01,Tamil Nadu,Madurai,C00101,Technology,7857.1,1446.66,1
+ORD1156,2025-06-01,Tamil Nadu,Madurai,C00069,Home & Lifestyle,4170.74,826.39,6
+ORD1157,2025-06-01,Tamil Nadu,Madurai,C00041,Technology,10810.01,2240.91,1
+ORD1158,2025-06-01,Tamil Nadu,Madurai,C00047,Office Supplies,5780.81,432.04,1
+ORD1159,2025-06-01,Tamil Nadu,Madurai,C00080,Home & Lifestyle,10594.99,1144.53,3
+ORD1160,2025-07-01,Tamil Nadu,Madurai,C00090,Furniture,13476.94,1588.0,5
+ORD1161,2025-07-01,Tamil Nadu,Madurai,C00062,Furniture,6590.6,1396.21,7
+ORD1162,2025-07-01,Tamil Nadu,Madurai,C00020,Technology,8559.52,1581.99,3
+ORD1163,2025-07-01,Tamil Nadu,Madurai,C00085,Home & Lifestyle,7703.33,1042.04,4
+ORD1164,2025-07-01,Tamil Nadu,Madurai,C00015,Office Supplies,3082.65,409.31,4
+ORD1165,2025-07-01,Tamil Nadu,Madurai,C00097,Furniture,6862.72,881.59,1
+ORD1166,2025-07-01,Tamil Nadu,Madurai,C00008,Technology,8061.4,1148.95,7
+ORD1167,2025-08-01,Tamil Nadu,Madurai,C00093,Furniture,2779.58,528.99,3
+ORD1168,2025-08-01,Tamil Nadu,Madurai,C00053,Furniture,6201.63,667.39,4
+ORD1169,2025-08-01,Tamil Nadu,Madurai,C00059,Home & Lifestyle,5264.22,993.73,3
+ORD1170,2025-08-01,Tamil Nadu,Madurai,C00023,Office Supplies,4858.02,527.68,5
+ORD1171,2025-08-01,Tamil Nadu,Madurai,C00032,Technology,11438.03,1828.24,3
+ORD1172,2025-08-01,Tamil Nadu,Madurai,C00027,Office Supplies,8110.65,1185.79,6
+ORD1173,2025-08-01,Tamil Nadu,Madurai,C00100,Office Supplies,5449.76,542.95,7
+ORD1174,2025-08-01,Tamil Nadu,Madurai,C00018,Technology,5399.96,1203.41,4
+ORD1175,2025-01-01,Karnataka,Bengaluru,C00088,Furniture,14490.86,3239.63,6
+ORD1176,2025-01-01,Karnataka,Bengaluru,C00018,Technology,2492.03,200.57,7
+ORD1177,2025-01-01,Karnataka,Bengaluru,C00078,Office Supplies,15080.87,1178.63,6
+ORD1178,2025-01-01,Karnataka,Bengaluru,C00019,Furniture,14846.97,2697.85,4
+ORD1179,2025-01-01,Karnataka,Bengaluru,C00036,Furniture,10187.7,1392.23,2
+ORD1180,2025-01-01,Karnataka,Bengaluru,C00001,Technology,7204.71,505.75,1
+ORD1181,2025-01-01,Karnataka,Bengaluru,C00087,Furniture,5267.25,732.21,4
+ORD1182,2025-01-01,Karnataka,Bengaluru,C00133,Home & Lifestyle,10647.34,1294.7,5
+ORD1183,2025-02-01,Karnataka,Bengaluru,C00156,Office Supplies,21810.21,2680.86,4
+ORD1184,2025-02-01,Karnataka,Bengaluru,C00042,Technology,9193.38,1690.2,7
+ORD1185,2025-02-01,Karnataka,Bengaluru,C00033,Technology,13749.16,2983.73,2
+ORD1186,2025-02-01,Karnataka,Bengaluru,C00016,Technology,18612.04,1632.29,1
+ORD1187,2025-02-01,Karnataka,Bengaluru,C00121,Technology,20473.32,3366.45,5
+ORD1188,2025-02-01,Karnataka,Bengaluru,C00117,Technology,19217.43,3248.88,6
+ORD1189,2025-03-01,Karnataka,Bengaluru,C00028,Office Supplies,8828.79,977.19,2
+ORD1190,2025-03-01,Karnataka,Bengaluru,C00157,Furniture,21156.69,4814.08,1
+ORD1191,2025-03-01,Karnataka,Bengaluru,C00062,Home & Lifestyle,16154.37,3196.53,1
+ORD1192,2025-03-01,Karnataka,Bengaluru,C00103,Technology,15233.94,1840.59,6
+ORD1193,2025-03-01,Karnataka,Bengaluru,C00014,Technology,5097.25,372.33,5
+ORD1194,2025-03-01,Karnataka,Bengaluru,C00029,Office Supplies,19619.04,3691.77,6
+ORD1195,2025-03-01,Karnataka,Bengaluru,C00054,Home & Lifestyle,18231.19,1643.8,6
+ORD1196,2025-04-01,Karnataka,Bengaluru,C00114,Technology,17954.26,4105.85,5
+ORD1197,2025-04-01,Karnataka,Bengaluru,C00046,Technology,28145.69,4603.01,1
+ORD1198,2025-04-01,Karnataka,Bengaluru,C00066,Home & Lifestyle,17859.38,2782.35,1
+ORD1199,2025-04-01,Karnataka,Bengaluru,C00029,Technology,13222.89,2183.51,5
+ORD1200,2025-04-01,Karnataka,Bengaluru,C00023,Office Supplies,7117.98,518.94,3
+ORD1201,2025-05-01,Karnataka,Bengaluru,C00102,Technology,23618.24,2611.85,5
+ORD1202,2025-05-01,Karnataka,Bengaluru,C00104,Office Supplies,19621.68,3500.89,4
+ORD1203,2025-05-01,Karnataka,Bengaluru,C00124,Office Supplies,16824.26,3824.94,2
+ORD1204,2025-05-01,Karnataka,Bengaluru,C00072,Office Supplies,16414.44,3239.63,3
+ORD1205,2025-05-01,Karnataka,Bengaluru,C00089,Furniture,13915.35,2954.85,5
+ORD1206,2025-06-01,Karnataka,Bengaluru,C00028,Technology,9096.12,896.43,5
+ORD1207,2025-06-01,Karnataka,Bengaluru,C00116,Home & Lifestyle,16222.26,1686.2,2
+ORD1208,2025-06-01,Karnataka,Bengaluru,C00059,Office Supplies,14808.98,1934.77,4
+ORD1209,2025-06-01,Karnataka,Bengaluru,C00071,Office Supplies,1599.48,312.34,4
+ORD1210,2025-06-01,Karnataka,Bengaluru,C00162,Technology,12809.83,2670.74,4
+ORD1211,2025-06-01,Karnataka,Bengaluru,C00147,Technology,21645.48,4090.48,6
+ORD1212,2025-07-01,Karnataka,Bengaluru,C00004,Home & Lifestyle,12720.51,2354.44,7
+ORD1213,2025-07-01,Karnataka,Bengaluru,C00151,Furniture,14102.94,2360.81,4
+ORD1214,2025-07-01,Karnataka,Bengaluru,C00099,Furniture,16631.99,3653.4,4
+ORD1215,2025-07-01,Karnataka,Bengaluru,C00080,Technology,12701.69,1690.05,6
+ORD1216,2025-07-01,Karnataka,Bengaluru,C00023,Technology,14352.24,1784.22,1
+ORD1217,2025-07-01,Karnataka,Bengaluru,C00163,Technology,6527.51,1243.89,5
+ORD1218,2025-07-01,Karnataka,Bengaluru,C00150,Technology,16053.85,1600.93,4
+ORD1219,2025-08-01,Karnataka,Bengaluru,C00010,Technology,13740.0,2020.31,4
+ORD1220,2025-08-01,Karnataka,Bengaluru,C00016,Office Supplies,4643.27,407.26,7
+ORD1221,2025-08-01,Karnataka,Bengaluru,C00040,Furniture,12138.05,2552.31,2
+ORD1222,2025-08-01,Karnataka,Bengaluru,C00132,Home & Lifestyle,7915.37,1761.01,7
+ORD1223,2025-08-01,Karnataka,Bengaluru,C00101,Technology,17788.35,2818.81,1
+ORD1224,2025-08-01,Karnataka,Bengaluru,C00073,Home & Lifestyle,9080.61,1423.64,1
+ORD1225,2025-08-01,Karnataka,Bengaluru,C00089,Technology,11265.06,2324.09,2
+ORD1226,2025-01-01,Karnataka,Mysuru,C00056,Office Supplies,9470.27,1225.46,6
+ORD1227,2025-01-01,Karnataka,Mysuru,C00039,Office Supplies,7765.3,800.53,5
+ORD1228,2025-01-01,Karnataka,Mysuru,C00090,Technology,7552.99,650.04,3
+ORD1229,2025-01-01,Karnataka,Mysuru,C00026,Home & Lifestyle,6120.22,833.4,1
+ORD1230,2025-01-01,Karnataka,Mysuru,C00043,Technology,10854.6,2238.37,5
+ORD1231,2025-01-01,Karnataka,Mysuru,C00084,Furniture,9607.85,1054.41,3
+ORD1232,2025-02-01,Karnataka,Mysuru,C00029,Home & Lifestyle,8491.23,1650.5,2
+ORD1233,2025-02-01,Karnataka,Mysuru,C00032,Furniture,7704.65,1200.78,4
+ORD1234,2025-02-01,Karnataka,Mysuru,C00079,Technology,8183.05,1819.58,4
+ORD1235,2025-02-01,Karnataka,Mysuru,C00009,Home & Lifestyle,9009.52,1429.87,4
+ORD1236,2025-02-01,Karnataka,Mysuru,C00092,Technology,10726.34,954.99,2
+ORD1237,2025-02-01,Karnataka,Mysuru,C00015,Furniture,9502.64,1372.2,7
+ORD1238,2025-03-01,Karnataka,Mysuru,C00039,Office Supplies,6053.93,1381.37,1
+ORD1239,2025-03-01,Karnataka,Mysuru,C00078,Office Supplies,2316.68,218.83,6
+ORD1240,2025-03-01,Karnataka,Mysuru,C00088,Furniture,4152.11,518.12,1
+ORD1241,2025-03-01,Karnataka,Mysuru,C00076,Office Supplies,5440.96,1071.77,6
+ORD1242,2025-03-01,Karnataka,Mysuru,C00021,Home & Lifestyle,3625.38,624.44,6
+ORD1243,2025-03-01,Karnataka,Mysuru,C00001,Home & Lifestyle,4980.16,398.06,3
+ORD1244,2025-03-01,Karnataka,Mysuru,C00044,Technology,4931.22,844.05,4
+ORD1245,2025-03-01,Karnataka,Mysuru,C00038,Home & Lifestyle,3630.15,675.89,6
+ORD1246,2025-03-01,Karnataka,Mysuru,C00044,Office Supplies,2873.14,418.46,5
+ORD1247,2025-04-01,Karnataka,Mysuru,C00050,Technology,6779.39,1392.22,3
+ORD1248,2025-04-01,Karnataka,Mysuru,C00056,Furniture,6045.22,1148.22,1
+ORD1249,2025-04-01,Karnataka,Mysuru,C00027,Office Supplies,4568.27,540.87,7
+ORD1250,2025-04-01,Karnataka,Mysuru,C00035,Furniture,7830.58,1053.23,7
+ORD1251,2025-04-01,Karnataka,Mysuru,C00085,Office Supplies,5664.36,1218.6,4
+ORD1252,2025-04-01,Karnataka,Mysuru,C00032,Office Supplies,4120.92,557.58,3
+ORD1253,2025-04-01,Karnataka,Mysuru,C00045,Technology,6061.86,1071.73,4
+ORD1254,2025-04-01,Karnataka,Mysuru,C00013,Office Supplies,6131.97,749.62,5
+ORD1255,2025-04-01,Karnataka,Mysuru,C00077,Office Supplies,2440.75,267.19,2
+ORD1256,2025-05-01,Karnataka,Mysuru,C00064,Technology,4947.46,456.08,2
+ORD1257,2025-05-01,Karnataka,Mysuru,C00027,Office Supplies,6018.01,616.27,7
+ORD1258,2025-05-01,Karnataka,Mysuru,C00052,Office Supplies,4783.06,801.69,6
+ORD1259,2025-05-01,Karnataka,Mysuru,C00025,Office Supplies,7341.89,1660.59,4
+ORD1260,2025-05-01,Karnataka,Mysuru,C00038,Office Supplies,6324.92,847.6,5
+ORD1261,2025-05-01,Karnataka,Mysuru,C00084,Office Supplies,4432.19,973.97,6
+ORD1262,2025-05-01,Karnataka,Mysuru,C00082,Furniture,7211.88,1070.04,4
+ORD1263,2025-05-01,Karnataka,Mysuru,C00061,Furniture,3885.14,839.3,7
+ORD1264,2025-05-01,Karnataka,Mysuru,C00088,Home & Lifestyle,6238.45,1180.31,7
+ORD1265,2025-06-01,Karnataka,Mysuru,C00023,Furniture,3312.98,359.25,6
+ORD1266,2025-06-01,Karnataka,Mysuru,C00058,Furniture,6366.63,1042.56,5
+ORD1267,2025-06-01,Karnataka,Mysuru,C00035,Technology,5193.04,1078.55,3
+ORD1268,2025-06-01,Karnataka,Mysuru,C00055,Technology,3936.41,777.84,2
+ORD1269,2025-06-01,Karnataka,Mysuru,C00013,Technology,5723.03,506.56,6
+ORD1270,2025-06-01,Karnataka,Mysuru,C00011,Home & Lifestyle,4261.21,403.26,3
+ORD1271,2025-06-01,Karnataka,Mysuru,C00003,Office Supplies,4927.39,1118.18,3
+ORD1272,2025-06-01,Karnataka,Mysuru,C00061,Technology,7008.21,794.04,1
+ORD1273,2025-07-01,Karnataka,Mysuru,C00085,Office Supplies,3737.74,759.53,5
+ORD1274,2025-07-01,Karnataka,Mysuru,C00017,Furniture,5609.13,842.06,3
+ORD1275,2025-07-01,Karnataka,Mysuru,C00066,Office Supplies,5469.21,1257.41,1
+ORD1276,2025-07-01,Karnataka,Mysuru,C00050,Technology,8153.97,1844.97,3
+ORD1277,2025-07-01,Karnataka,Mysuru,C00031,Furniture,8432.9,659.68,3
+ORD1278,2025-07-01,Karnataka,Mysuru,C00064,Furniture,8635.02,1754.11,7
+ORD1279,2025-07-01,Karnataka,Mysuru,C00079,Furniture,8960.51,1700.81,6
+ORD1280,2025-08-01,Karnataka,Mysuru,C00016,Home & Lifestyle,5629.61,1185.88,4
+ORD1281,2025-08-01,Karnataka,Mysuru,C00087,Technology,6083.32,491.55,1
+ORD1282,2025-08-01,Karnataka,Mysuru,C00049,Technology,4083.67,791.99,1
+ORD1283,2025-08-01,Karnataka,Mysuru,C00010,Office Supplies,8659.1,838.89,1
+ORD1284,2025-08-01,Karnataka,Mysuru,C00003,Home & Lifestyle,3821.62,597.05,2
+ORD1285,2025-08-01,Karnataka,Mysuru,C00044,Technology,5145.11,967.53,6
+ORD1286,2025-08-01,Karnataka,Mysuru,C00056,Office Supplies,5283.3,1004.05,2
+ORD1287,2025-08-01,Karnataka,Mysuru,C00068,Furniture,1812.01,187.25,4
+ORD1288,2025-08-01,Karnataka,Mysuru,C00062,Technology,6303.01,619.0,6
+ORD1289,2025-01-01,Karnataka,Mangaluru,C00016,Home & Lifestyle,9552.17,2182.31,6
+ORD1290,2025-01-01,Karnataka,Mangaluru,C00013,Office Supplies,11093.45,1473.95,2
+ORD1291,2025-01-01,Karnataka,Mangaluru,C00079,Home & Lifestyle,1647.38,166.0,5
+ORD1292,2025-01-01,Karnataka,Mangaluru,C00020,Office Supplies,8236.18,1544.74,1
+ORD1293,2025-01-01,Karnataka,Mangaluru,C00051,Office Supplies,16372.27,3007.34,4
+ORD1294,2025-02-01,Karnataka,Mangaluru,C00048,Office Supplies,3275.61,365.65,1
+ORD1295,2025-02-01,Karnataka,Mangaluru,C00026,Office Supplies,4199.38,671.04,3
+ORD1296,2025-02-01,Karnataka,Mangaluru,C00015,Technology,10252.42,1233.98,3
+ORD1297,2025-02-01,Karnataka,Mangaluru,C00041,Office Supplies,10898.57,764.76,4
+ORD1298,2025-02-01,Karnataka,Mangaluru,C00001,Home & Lifestyle,10096.09,984.51,2
+ORD1299,2025-03-01,Karnataka,Mangaluru,C00081,Furniture,6679.18,1467.33,4
+ORD1300,2025-03-01,Karnataka,Mangaluru,C00006,Technology,8267.47,837.31,3
+ORD1301,2025-03-01,Karnataka,Mangaluru,C00062,Technology,3236.2,333.71,1
+ORD1302,2025-03-01,Karnataka,Mangaluru,C00039,Technology,4829.34,1002.79,2
+ORD1303,2025-03-01,Karnataka,Mangaluru,C00029,Furniture,3534.15,449.47,3
+ORD1304,2025-03-01,Karnataka,Mangaluru,C00024,Office Supplies,4184.87,887.77,1
+ORD1305,2025-03-01,Karnataka,Mangaluru,C00084,Technology,2703.32,239.11,4
+ORD1306,2025-03-01,Karnataka,Mangaluru,C00056,Technology,7208.26,1374.5,1
+ORD1307,2025-03-01,Karnataka,Mangaluru,C00074,Office Supplies,6304.26,485.86,2
+ORD1308,2025-04-01,Karnataka,Mangaluru,C00006,Home & Lifestyle,7627.59,1517.82,3
+ORD1309,2025-04-01,Karnataka,Mangaluru,C00084,Home & Lifestyle,3891.15,579.73,2
+ORD1310,2025-04-01,Karnataka,Mangaluru,C00027,Furniture,7129.31,1166.07,7
+ORD1311,2025-04-01,Karnataka,Mangaluru,C00043,Furniture,7753.27,670.85,1
+ORD1312,2025-04-01,Karnataka,Mangaluru,C00072,Office Supplies,10036.26,1358.78,7
+ORD1313,2025-04-01,Karnataka,Mangaluru,C00040,Office Supplies,5545.39,1215.8,4
+ORD1314,2025-04-01,Karnataka,Mangaluru,C00066,Furniture,8501.36,1367.61,3
+ORD1315,2025-05-01,Karnataka,Mangaluru,C00042,Office Supplies,5686.52,689.86,7
+ORD1316,2025-05-01,Karnataka,Mangaluru,C00032,Furniture,11849.12,1144.27,4
+ORD1317,2025-05-01,Karnataka,Mangaluru,C00066,Furniture,9489.45,1518.57,6
+ORD1318,2025-05-01,Karnataka,Mangaluru,C00068,Technology,5409.86,1181.52,2
+ORD1319,2025-05-01,Karnataka,Mangaluru,C00054,Office Supplies,11342.41,2509.89,6
+ORD1320,2025-05-01,Karnataka,Mangaluru,C00036,Home & Lifestyle,5941.0,420.26,5
+ORD1321,2025-06-01,Karnataka,Mangaluru,C00085,Office Supplies,8345.91,1576.99,5
+ORD1322,2025-06-01,Karnataka,Mangaluru,C00014,Furniture,11387.52,807.1,6
+ORD1323,2025-06-01,Karnataka,Mangaluru,C00052,Furniture,8930.3,1158.17,6
+ORD1324,2025-06-01,Karnataka,Mangaluru,C00077,Technology,7682.84,1490.36,4
+ORD1325,2025-06-01,Karnataka,Mangaluru,C00014,Office Supplies,11536.45,2586.16,4
+ORD1326,2025-07-01,Karnataka,Mangaluru,C00078,Technology,3814.97,803.06,5
+ORD1327,2025-07-01,Karnataka,Mangaluru,C00034,Technology,6776.76,996.74,2
+ORD1328,2025-07-01,Karnataka,Mangaluru,C00051,Home & Lifestyle,3756.72,518.41,7
+ORD1329,2025-07-01,Karnataka,Mangaluru,C00034,Furniture,3412.5,672.81,2
+ORD1330,2025-07-01,Karnataka,Mangaluru,C00076,Furniture,6685.24,1403.19,1
+ORD1331,2025-07-01,Karnataka,Mangaluru,C00003,Office Supplies,2840.52,512.49,5
+ORD1332,2025-07-01,Karnataka,Mangaluru,C00015,Office Supplies,5583.29,943.54,1
+ORD1333,2025-07-01,Karnataka,Mangaluru,C00004,Furniture,6174.25,643.93,4
+ORD1334,2025-08-01,Karnataka,Mangaluru,C00052,Furniture,5775.7,1279.73,2
+ORD1335,2025-08-01,Karnataka,Mangaluru,C00018,Home & Lifestyle,14578.48,1208.81,3
+ORD1336,2025-08-01,Karnataka,Mangaluru,C00053,Home & Lifestyle,8358.59,1158.87,5
+ORD1337,2025-08-01,Karnataka,Mangaluru,C00013,Technology,7419.85,1698.9,4
+ORD1338,2025-08-01,Karnataka,Mangaluru,C00044,Technology,6803.14,804.69,7
+ORD1339,2025-01-01,Maharashtra,Mumbai,C00168,Technology,15606.15,3183.59,7
+ORD1340,2025-01-01,Maharashtra,Mumbai,C00022,Technology,21523.42,2043.03,6
+ORD1341,2025-01-01,Maharashtra,Mumbai,C00099,Home & Lifestyle,11345.18,1515.23,6
+ORD1342,2025-01-01,Maharashtra,Mumbai,C00083,Technology,5549.75,664.33,6
+ORD1343,2025-01-01,Maharashtra,Mumbai,C00036,Furniture,8205.58,698.18,5
+ORD1344,2025-01-01,Maharashtra,Mumbai,C00161,Office Supplies,6506.79,1471.47,5
+ORD1345,2025-01-01,Maharashtra,Mumbai,C00156,Home & Lifestyle,13036.41,2572.43,3
+ORD1346,2025-02-01,Maharashtra,Mumbai,C00072,Home & Lifestyle,19598.68,3582.13,4
+ORD1347,2025-02-01,Maharashtra,Mumbai,C00142,Furniture,12421.53,1588.17,4
+ORD1348,2025-02-01,Maharashtra,Mumbai,C00037,Technology,8382.66,1632.77,3
+ORD1349,2025-02-01,Maharashtra,Mumbai,C00135,Home & Lifestyle,19615.25,1483.47,4
+ORD1350,2025-02-01,Maharashtra,Mumbai,C00059,Technology,21301.58,2236.51,2
+ORD1351,2025-02-01,Maharashtra,Mumbai,C00071,Home & Lifestyle,6966.51,751.11,4
+ORD1352,2025-02-01,Maharashtra,Mumbai,C00105,Technology,10988.94,1112.3,1
+ORD1353,2025-03-01,Maharashtra,Mumbai,C00106,Home & Lifestyle,22397.39,3811.1,6
+ORD1354,2025-03-01,Maharashtra,Mumbai,C00038,Home & Lifestyle,32075.69,6680.14,5
+ORD1355,2025-03-01,Maharashtra,Mumbai,C00176,Furniture,13173.43,1398.34,3
+ORD1356,2025-03-01,Maharashtra,Mumbai,C00082,Home & Lifestyle,18571.87,3590.38,1
+ORD1357,2025-03-01,Maharashtra,Mumbai,C00100,Technology,26993.94,4710.73,2
+ORD1358,2025-04-01,Maharashtra,Mumbai,C00030,Technology,14009.53,1359.2,4
+ORD1359,2025-04-01,Maharashtra,Mumbai,C00133,Technology,8171.93,1222.71,7
+ORD1360,2025-04-01,Maharashtra,Mumbai,C00099,Office Supplies,9813.38,2248.94,4
+ORD1361,2025-04-01,Maharashtra,Mumbai,C00019,Furniture,8952.27,722.38,4
+ORD1362,2025-04-01,Maharashtra,Mumbai,C00136,Technology,10947.89,855.4,5
+ORD1363,2025-04-01,Maharashtra,Mumbai,C00111,Furniture,10324.83,1508.35,7
+ORD1364,2025-04-01,Maharashtra,Mumbai,C00133,Home & Lifestyle,11096.64,2164.75,1
+ORD1365,2025-04-01,Maharashtra,Mumbai,C00168,Office Supplies,20315.09,3473.28,3
+ORD1366,2025-05-01,Maharashtra,Mumbai,C00065,Office Supplies,20255.13,4530.95,5
+ORD1367,2025-05-01,Maharashtra,Mumbai,C00069,Furniture,20385.94,3076.69,1
+ORD1368,2025-05-01,Maharashtra,Mumbai,C00137,Furniture,8039.08,1521.26,3
+ORD1369,2025-05-01,Maharashtra,Mumbai,C00025,Technology,15264.76,2893.64,2
+ORD1370,2025-05-01,Maharashtra,Mumbai,C00166,Technology,26046.22,5807.46,6
+ORD1371,2025-05-01,Maharashtra,Mumbai,C00029,Technology,17633.22,2727.91,2
+ORD1372,2025-06-01,Maharashtra,Mumbai,C00135,Office Supplies,7463.97,949.64,6
+ORD1373,2025-06-01,Maharashtra,Mumbai,C00146,Technology,10831.27,1292.53,4
+ORD1374,2025-06-01,Maharashtra,Mumbai,C00071,Office Supplies,6570.5,533.45,1
+ORD1375,2025-06-01,Maharashtra,Mumbai,C00079,Office Supplies,6303.41,1263.28,4
+ORD1376,2025-06-01,Maharashtra,Mumbai,C00039,Home & Lifestyle,8093.94,1033.84,4
+ORD1377,2025-06-01,Maharashtra,Mumbai,C00034,Furniture,11921.56,1294.07,2
+ORD1378,2025-06-01,Maharashtra,Mumbai,C00169,Furniture,10673.18,970.65,6
+ORD1379,2025-06-01,Maharashtra,Mumbai,C00003,Furniture,3416.04,368.11,4
+ORD1380,2025-06-01,Maharashtra,Mumbai,C00100,Home & Lifestyle,14692.83,2540.09,6
+ORD1381,2025-07-01,Maharashtra,Mumbai,C00161,Home & Lifestyle,1535.32,326.05,6
+ORD1382,2025-07-01,Maharashtra,Mumbai,C00169,Office Supplies,25017.12,2076.04,5
+ORD1383,2025-07-01,Maharashtra,Mumbai,C00003,Furniture,22185.99,2999.06,4
+ORD1384,2025-07-01,Maharashtra,Mumbai,C00106,Office Supplies,11255.72,983.58,5
+ORD1385,2025-07-01,Maharashtra,Mumbai,C00042,Office Supplies,8050.93,1845.05,5
+ORD1386,2025-08-01,Maharashtra,Mumbai,C00022,Furniture,11029.63,1245.17,7
+ORD1387,2025-08-01,Maharashtra,Mumbai,C00153,Home & Lifestyle,4154.52,661.07,5
+ORD1388,2025-08-01,Maharashtra,Mumbai,C00114,Technology,4882.62,387.05,3
+ORD1389,2025-08-01,Maharashtra,Mumbai,C00117,Furniture,5533.92,990.64,7
+ORD1390,2025-08-01,Maharashtra,Mumbai,C00125,Technology,12979.23,1458.27,2
+ORD1391,2025-08-01,Maharashtra,Mumbai,C00171,Technology,7439.82,1490.31,7
+ORD1392,2025-08-01,Maharashtra,Mumbai,C00078,Technology,6257.79,702.97,2
+ORD1393,2025-08-01,Maharashtra,Mumbai,C00001,Furniture,10307.85,2001.03,4
+ORD1394,2025-08-01,Maharashtra,Mumbai,C00113,Furniture,5269.22,548.48,6
+ORD1395,2025-01-01,Maharashtra,Pune,C00001,Office Supplies,2488.41,189.57,2
+ORD1396,2025-01-01,Maharashtra,Pune,C00031,Office Supplies,11242.31,947.13,1
+ORD1397,2025-01-01,Maharashtra,Pune,C00058,Office Supplies,2076.25,208.07,2
+ORD1398,2025-01-01,Maharashtra,Pune,C00029,Furniture,5109.6,1062.24,4
+ORD1399,2025-01-01,Maharashtra,Pune,C00094,Office Supplies,10696.91,1453.66,5
+ORD1400,2025-01-01,Maharashtra,Pune,C00059,Home & Lifestyle,14496.27,2707.47,1
+ORD1401,2025-01-01,Maharashtra,Pune,C00110,Technology,13504.38,1378.66,2
+ORD1402,2025-01-01,Maharashtra,Pune,C00027,Furniture,11108.92,2192.56,2
+ORD1403,2025-02-01,Maharashtra,Pune,C00079,Technology,7734.06,856.6,6
+ORD1404,2025-02-01,Maharashtra,Pune,C00040,Home & Lifestyle,9942.29,1053.39,1
+ORD1405,2025-02-01,Maharashtra,Pune,C00059,Furniture,6304.65,604.68,6
+ORD1406,2025-02-01,Maharashtra,Pune,C00115,Office Supplies,11753.28,2547.91,5
+ORD1407,2025-02-01,Maharashtra,Pune,C00090,Home & Lifestyle,12921.27,1008.97,6
+ORD1408,2025-02-01,Maharashtra,Pune,C00125,Furniture,6105.98,1169.87,7
+ORD1409,2025-02-01,Maharashtra,Pune,C00088,Office Supplies,11497.15,2144.68,1
+ORD1410,2025-02-01,Maharashtra,Pune,C00142,Home & Lifestyle,7870.84,1488.87,4
+ORD1411,2025-02-01,Maharashtra,Pune,C00007,Office Supplies,7147.21,635.07,6
+ORD1412,2025-03-01,Maharashtra,Pune,C00035,Office Supplies,8109.01,1323.58,7
+ORD1413,2025-03-01,Maharashtra,Pune,C00058,Office Supplies,7018.45,768.35,6
+ORD1414,2025-03-01,Maharashtra,Pune,C00107,Office Supplies,7778.89,779.17,3
+ORD1415,2025-03-01,Maharashtra,Pune,C00116,Home & Lifestyle,10560.61,2290.15,2
+ORD1416,2025-03-01,Maharashtra,Pune,C00143,Furniture,8155.47,1189.31,1
+ORD1417,2025-03-01,Maharashtra,Pune,C00144,Technology,9074.87,1906.51,1
+ORD1418,2025-03-01,Maharashtra,Pune,C00042,Office Supplies,8193.02,1858.15,4
+ORD1419,2025-03-01,Maharashtra,Pune,C00129,Furniture,7804.3,966.93,2
+ORD1420,2025-03-01,Maharashtra,Pune,C00088,Office Supplies,6400.85,473.1,4
+ORD1421,2025-04-01,Maharashtra,Pune,C00134,Office Supplies,17853.33,1407.44,5
+ORD1422,2025-04-01,Maharashtra,Pune,C00066,Home & Lifestyle,13713.56,1829.8,3
+ORD1423,2025-04-01,Maharashtra,Pune,C00061,Technology,6027.1,1257.6,7
+ORD1424,2025-04-01,Maharashtra,Pune,C00033,Home & Lifestyle,7392.86,1145.94,6
+ORD1425,2025-04-01,Maharashtra,Pune,C00060,Technology,5329.65,396.25,6
+ORD1426,2025-04-01,Maharashtra,Pune,C00050,Office Supplies,13263.77,2507.37,7
+ORD1427,2025-05-01,Maharashtra,Pune,C00078,Furniture,7168.1,1236.28,3
+ORD1428,2025-05-01,Maharashtra,Pune,C00030,Home & Lifestyle,6809.15,857.48,7
+ORD1429,2025-05-01,Maharashtra,Pune,C00084,Technology,5593.93,1199.69,5
+ORD1430,2025-05-01,Maharashtra,Pune,C00134,Furniture,10151.04,1054.53,1
+ORD1431,2025-05-01,Maharashtra,Pune,C00014,Technology,6579.06,1502.47,1
+ORD1432,2025-05-01,Maharashtra,Pune,C00011,Technology,5797.03,943.98,1
+ORD1433,2025-05-01,Maharashtra,Pune,C00113,Office Supplies,8188.66,1409.72,4
+ORD1434,2025-05-01,Maharashtra,Pune,C00076,Office Supplies,6990.56,876.41,2
+ORD1435,2025-05-01,Maharashtra,Pune,C00068,Technology,6136.99,685.58,3
+ORD1436,2025-06-01,Maharashtra,Pune,C00110,Home & Lifestyle,8553.53,1537.65,2
+ORD1437,2025-06-01,Maharashtra,Pune,C00094,Technology,16790.02,2001.81,6
+ORD1438,2025-06-01,Maharashtra,Pune,C00110,Office Supplies,12064.0,1413.94,2
+ORD1439,2025-06-01,Maharashtra,Pune,C00143,Furniture,18385.9,3116.37,4
+ORD1440,2025-06-01,Maharashtra,Pune,C00065,Office Supplies,15556.79,2815.26,5
+ORD1441,2025-07-01,Maharashtra,Pune,C00098,Office Supplies,6152.34,870.52,1
+ORD1442,2025-07-01,Maharashtra,Pune,C00060,Technology,12166.74,1710.08,6
+ORD1443,2025-07-01,Maharashtra,Pune,C00108,Technology,8515.2,1339.68,1
+ORD1444,2025-07-01,Maharashtra,Pune,C00111,Furniture,14902.62,2520.85,6
+ORD1445,2025-07-01,Maharashtra,Pune,C00135,Furniture,10167.11,1690.99,7
+ORD1446,2025-07-01,Maharashtra,Pune,C00107,Technology,9802.22,1441.46,4
+ORD1447,2025-07-01,Maharashtra,Pune,C00134,Furniture,13340.8,2987.7,4
+ORD1448,2025-07-01,Maharashtra,Pune,C00066,Technology,12715.8,1083.77,5
+ORD1449,2025-08-01,Maharashtra,Pune,C00094,Office Supplies,5815.71,437.02,4
+ORD1450,2025-08-01,Maharashtra,Pune,C00032,Technology,12345.08,1194.74,4
+ORD1451,2025-08-01,Maharashtra,Pune,C00059,Furniture,13657.57,1856.9,5
+ORD1452,2025-08-01,Maharashtra,Pune,C00042,Technology,17616.98,2643.14,6
+ORD1453,2025-08-01,Maharashtra,Pune,C00023,Home & Lifestyle,5305.73,561.51,6
+ORD1454,2025-01-01,Maharashtra,Nagpur,C00029,Technology,7132.9,1164.03,6
+ORD1455,2025-01-01,Maharashtra,Nagpur,C00100,Home & Lifestyle,7838.96,1350.22,6
+ORD1456,2025-01-01,Maharashtra,Nagpur,C00086,Home & Lifestyle,9498.89,1468.21,5
+ORD1457,2025-01-01,Maharashtra,Nagpur,C00084,Furniture,8686.19,1977.84,4
+ORD1458,2025-01-01,Maharashtra,Nagpur,C00099,Home & Lifestyle,8431.36,953.26,1
+ORD1459,2025-01-01,Maharashtra,Nagpur,C00033,Office Supplies,8051.99,1214.89,5
+ORD1460,2025-01-01,Maharashtra,Nagpur,C00064,Furniture,10076.13,1243.07,3
+ORD1461,2025-01-01,Maharashtra,Nagpur,C00034,Technology,8727.65,1798.62,7
+ORD1462,2025-02-01,Maharashtra,Nagpur,C00006,Office Supplies,4838.64,355.08,2
+ORD1463,2025-02-01,Maharashtra,Nagpur,C00098,Technology,8309.01,947.27,3
+ORD1464,2025-02-01,Maharashtra,Nagpur,C00069,Technology,5935.03,436.08,1
+ORD1465,2025-02-01,Maharashtra,Nagpur,C00003,Technology,4122.1,581.83,6
+ORD1466,2025-02-01,Maharashtra,Nagpur,C00068,Technology,10347.68,2202.9,4
+ORD1467,2025-02-01,Maharashtra,Nagpur,C00013,Technology,9459.06,1493.77,1
+ORD1468,2025-02-01,Maharashtra,Nagpur,C00069,Technology,6269.64,1165.97,2
+ORD1469,2025-03-01,Maharashtra,Nagpur,C00060,Home & Lifestyle,4217.78,497.88,7
+ORD1470,2025-03-01,Maharashtra,Nagpur,C00048,Furniture,4946.1,382.6,1
+ORD1471,2025-03-01,Maharashtra,Nagpur,C00036,Office Supplies,11165.21,1566.13,4
+ORD1472,2025-03-01,Maharashtra,Nagpur,C00065,Office Supplies,11518.69,2300.09,2
+ORD1473,2025-03-01,Maharashtra,Nagpur,C00072,Technology,7980.55,1329.12,5
+ORD1474,2025-04-01,Maharashtra,Nagpur,C00018,Technology,4346.94,592.18,1
+ORD1475,2025-04-01,Maharashtra,Nagpur,C00009,Home & Lifestyle,7336.28,749.88,2
+ORD1476,2025-04-01,Maharashtra,Nagpur,C00061,Technology,10857.32,2413.67,7
+ORD1477,2025-04-01,Maharashtra,Nagpur,C00051,Office Supplies,7590.49,1631.53,1
+ORD1478,2025-04-01,Maharashtra,Nagpur,C00024,Office Supplies,10655.58,2194.69,7
+ORD1479,2025-04-01,Maharashtra,Nagpur,C00007,Office Supplies,7151.85,1154.99,5
+ORD1480,2025-05-01,Maharashtra,Nagpur,C00016,Office Supplies,4901.82,915.49,2
+ORD1481,2025-05-01,Maharashtra,Nagpur,C00085,Furniture,7572.59,908.37,7
+ORD1482,2025-05-01,Maharashtra,Nagpur,C00097,Office Supplies,9941.72,973.98,3
+ORD1483,2025-05-01,Maharashtra,Nagpur,C00022,Furniture,5494.67,1030.05,1
+ORD1484,2025-05-01,Maharashtra,Nagpur,C00022,Home & Lifestyle,7628.67,1573.61,6
+ORD1485,2025-05-01,Maharashtra,Nagpur,C00025,Office Supplies,4436.7,493.64,1
+ORD1486,2025-05-01,Maharashtra,Nagpur,C00070,Home & Lifestyle,6737.97,566.96,5
+ORD1487,2025-06-01,Maharashtra,Nagpur,C00086,Technology,11252.17,2144.7,3
+ORD1488,2025-06-01,Maharashtra,Nagpur,C00015,Furniture,5278.58,808.74,2
+ORD1489,2025-06-01,Maharashtra,Nagpur,C00032,Furniture,4043.93,704.16,6
+ORD1490,2025-06-01,Maharashtra,Nagpur,C00019,Home & Lifestyle,5308.9,491.93,1
+ORD1491,2025-06-01,Maharashtra,Nagpur,C00028,Office Supplies,7841.46,908.47,2
+ORD1492,2025-06-01,Maharashtra,Nagpur,C00046,Furniture,8542.22,1311.23,1
+ORD1493,2025-06-01,Maharashtra,Nagpur,C00027,Technology,10567.32,1371.58,2
+ORD1494,2025-06-01,Maharashtra,Nagpur,C00033,Technology,7238.86,794.3,5
+ORD1495,2025-07-01,Maharashtra,Nagpur,C00046,Furniture,7318.65,954.75,6
+ORD1496,2025-07-01,Maharashtra,Nagpur,C00054,Office Supplies,8130.37,1239.24,6
+ORD1497,2025-07-01,Maharashtra,Nagpur,C00035,Furniture,4919.27,960.49,6
+ORD1498,2025-07-01,Maharashtra,Nagpur,C00095,Technology,11895.51,2286.5,7
+ORD1499,2025-07-01,Maharashtra,Nagpur,C00029,Office Supplies,8725.38,1907.94,7
+ORD1500,2025-07-01,Maharashtra,Nagpur,C00099,Technology,7002.37,1103.0,4
+ORD1501,2025-08-01,Maharashtra,Nagpur,C00080,Home & Lifestyle,10460.9,1489.65,3
+ORD1502,2025-08-01,Maharashtra,Nagpur,C00011,Furniture,6247.65,1415.01,6
+ORD1503,2025-08-01,Maharashtra,Nagpur,C00030,Technology,11373.47,1713.42,4
+ORD1504,2025-08-01,Maharashtra,Nagpur,C00005,Furniture,12515.77,1882.2,1
+ORD1505,2025-08-01,Maharashtra,Nagpur,C00099,Technology,10548.72,2189.12,7
+ORD1506,2025-01-01,Telangana,Hyderabad,C00074,Technology,2255.97,298.65,3
+ORD1507,2025-01-01,Telangana,Hyderabad,C00088,Home & Lifestyle,14203.68,1679.22,2
+ORD1508,2025-01-01,Telangana,Hyderabad,C00006,Furniture,21175.41,3786.28,4
+ORD1509,2025-01-01,Telangana,Hyderabad,C00030,Office Supplies,18669.36,2367.93,3
+ORD1510,2025-01-01,Telangana,Hyderabad,C00058,Office Supplies,12673.84,1619.82,1
+ORD1511,2025-02-01,Telangana,Hyderabad,C00010,Technology,9766.36,1219.08,5
+ORD1512,2025-02-01,Telangana,Hyderabad,C00123,Furniture,13092.99,1416.07,1
+ORD1513,2025-02-01,Telangana,Hyderabad,C00112,Technology,11280.16,2480.56,6
+ORD1514,2025-02-01,Telangana,Hyderabad,C00038,Office Supplies,6003.85,1373.98,5
+ORD1515,2025-02-01,Telangana,Hyderabad,C00081,Technology,10639.76,1652.57,3
+ORD1516,2025-02-01,Telangana,Hyderabad,C00130,Office Supplies,9342.64,2040.68,2
+ORD1517,2025-02-01,Telangana,Hyderabad,C00100,Technology,5015.27,543.86,2
+ORD1518,2025-02-01,Telangana,Hyderabad,C00056,Technology,7638.52,770.5,2
+ORD1519,2025-02-01,Telangana,Hyderabad,C00151,Furniture,2657.01,325.4,3
+ORD1520,2025-03-01,Telangana,Hyderabad,C00015,Technology,8718.76,1665.84,5
+ORD1521,2025-03-01,Telangana,Hyderabad,C00164,Home & Lifestyle,13716.71,2127.35,7
+ORD1522,2025-03-01,Telangana,Hyderabad,C00052,Office Supplies,15087.99,3094.3,4
+ORD1523,2025-03-01,Telangana,Hyderabad,C00148,Furniture,14613.35,2908.41,6
+ORD1524,2025-03-01,Telangana,Hyderabad,C00051,Home & Lifestyle,5628.21,1289.33,4
+ORD1525,2025-03-01,Telangana,Hyderabad,C00128,Technology,10795.85,814.75,5
+ORD1526,2025-04-01,Telangana,Hyderabad,C00122,Office Supplies,6915.86,592.42,6
+ORD1527,2025-04-01,Telangana,Hyderabad,C00125,Furniture,12382.88,1754.83,2
+ORD1528,2025-04-01,Telangana,Hyderabad,C00077,Furniture,9706.97,2045.32,2
+ORD1529,2025-04-01,Telangana,Hyderabad,C00031,Home & Lifestyle,13361.08,1636.05,2
+ORD1530,2025-04-01,Telangana,Hyderabad,C00123,Furniture,10864.67,1634.36,4
+ORD1531,2025-04-01,Telangana,Hyderabad,C00009,Furniture,8769.97,1193.99,2
+ORD1532,2025-04-01,Telangana,Hyderabad,C00080,Technology,18904.87,3696.95,6
+ORD1533,2025-04-01,Telangana,Hyderabad,C00082,Home & Lifestyle,9380.02,1446.71,7
+ORD1534,2025-05-01,Telangana,Hyderabad,C00029,Home & Lifestyle,17239.27,1933.42,2
+ORD1535,2025-05-01,Telangana,Hyderabad,C00154,Technology,13738.58,2546.67,2
+ORD1536,2025-05-01,Telangana,Hyderabad,C00010,Office Supplies,15933.73,1287.52,4
+ORD1537,2025-05-01,Telangana,Hyderabad,C00085,Technology,15103.66,1344.05,3
+ORD1538,2025-05-01,Telangana,Hyderabad,C00155,Home & Lifestyle,14575.31,1774.14,1
+ORD1539,2025-05-01,Telangana,Hyderabad,C00097,Office Supplies,9131.99,867.6,5
+ORD1540,2025-05-01,Telangana,Hyderabad,C00018,Home & Lifestyle,14487.08,3036.57,2
+ORD1541,2025-06-01,Telangana,Hyderabad,C00128,Technology,23527.39,5146.41,7
+ORD1542,2025-06-01,Telangana,Hyderabad,C00109,Furniture,8699.06,1238.68,7
+ORD1543,2025-06-01,Telangana,Hyderabad,C00122,Technology,13498.98,1492.03,3
+ORD1544,2025-06-01,Telangana,Hyderabad,C00079,Technology,14583.6,2546.25,5
+ORD1545,2025-06-01,Telangana,Hyderabad,C00017,Office Supplies,4604.23,1022.03,3
+ORD1546,2025-06-01,Telangana,Hyderabad,C00147,Home & Lifestyle,11649.84,1412.26,6
+ORD1547,2025-06-01,Telangana,Hyderabad,C00155,Office Supplies,15081.83,1202.04,3
+ORD1548,2025-07-01,Telangana,Hyderabad,C00061,Technology,12843.12,1303.75,5
+ORD1549,2025-07-01,Telangana,Hyderabad,C00044,Office Supplies,11272.02,1411.95,5
+ORD1550,2025-07-01,Telangana,Hyderabad,C00089,Office Supplies,12510.38,2051.74,2
+ORD1551,2025-07-01,Telangana,Hyderabad,C00160,Office Supplies,10296.51,2028.29,3
+ORD1552,2025-07-01,Telangana,Hyderabad,C00010,Furniture,15342.07,3496.06,6
+ORD1553,2025-07-01,Telangana,Hyderabad,C00076,Technology,8635.93,779.39,5
+ORD1554,2025-07-01,Telangana,Hyderabad,C00125,Office Supplies,9514.89,1989.54,5
+ORD1555,2025-08-01,Telangana,Hyderabad,C00153,Office Supplies,7812.76,1633.25,5
+ORD1556,2025-08-01,Telangana,Hyderabad,C00008,Office Supplies,12676.62,2632.37,1
+ORD1557,2025-08-01,Telangana,Hyderabad,C00124,Furniture,6808.64,845.93,5
+ORD1558,2025-08-01,Telangana,Hyderabad,C00117,Technology,6927.7,1469.26,5
+ORD1559,2025-08-01,Telangana,Hyderabad,C00118,Technology,9544.89,2152.67,6
+ORD1560,2025-08-01,Telangana,Hyderabad,C00028,Office Supplies,13963.35,1645.72,5
+ORD1561,2025-08-01,Telangana,Hyderabad,C00115,Office Supplies,7987.79,565.35,1
+ORD1562,2025-08-01,Telangana,Hyderabad,C00158,Home & Lifestyle,10325.66,1502.0,6
+ORD1563,2025-01-01,Telangana,Warangal,C00038,Furniture,4240.95,650.88,4
+ORD1564,2025-01-01,Telangana,Warangal,C00034,Office Supplies,8285.49,1899.05,6
+ORD1565,2025-01-01,Telangana,Warangal,C00007,Furniture,6545.05,826.9,2
+ORD1566,2025-01-01,Telangana,Warangal,C00023,Technology,6500.03,971.14,5
+ORD1567,2025-01-01,Telangana,Warangal,C00072,Technology,4455.62,599.39,6
+ORD1568,2025-01-01,Telangana,Warangal,C00007,Technology,500.0,51.72,1
+ORD1569,2025-02-01,Telangana,Warangal,C00011,Furniture,11858.69,1544.92,5
+ORD1570,2025-02-01,Telangana,Warangal,C00025,Technology,9683.97,1746.62,6
+ORD1571,2025-02-01,Telangana,Warangal,C00017,Furniture,11118.82,901.32,7
+ORD1572,2025-02-01,Telangana,Warangal,C00026,Technology,11767.56,1366.09,2
+ORD1573,2025-02-01,Telangana,Warangal,C00001,Technology,15603.05,3178.1,6
+ORD1574,2025-03-01,Telangana,Warangal,C00007,Technology,7027.38,1451.72,6
+ORD1575,2025-03-01,Telangana,Warangal,C00019,Office Supplies,9434.2,1861.22,7
+ORD1576,2025-03-01,Telangana,Warangal,C00039,Office Supplies,12014.88,1129.65,5
+ORD1577,2025-03-01,Telangana,Warangal,C00065,Technology,12232.6,2591.03,1
+ORD1578,2025-03-01,Telangana,Warangal,C00052,Office Supplies,7592.8,1040.0,1
+ORD1579,2025-04-01,Telangana,Warangal,C00028,Furniture,9934.82,1181.02,4
+ORD1580,2025-04-01,Telangana,Warangal,C00060,Furniture,8205.64,1719.38,2
+ORD1581,2025-04-01,Telangana,Warangal,C00017,Technology,9332.57,1919.03,5
+ORD1582,2025-04-01,Telangana,Warangal,C00008,Technology,6921.59,536.84,2
+ORD1583,2025-04-01,Telangana,Warangal,C00024,Home & Lifestyle,8947.23,1697.21,6
+ORD1584,2025-04-01,Telangana,Warangal,C00009,Office Supplies,6556.5,835.77,1
+ORD1585,2025-05-01,Telangana,Warangal,C00001,Office Supplies,4060.4,451.59,3
+ORD1586,2025-05-01,Telangana,Warangal,C00015,Technology,7498.91,1240.55,2
+ORD1587,2025-05-01,Telangana,Warangal,C00062,Office Supplies,6395.11,1272.14,2
+ORD1588,2025-05-01,Telangana,Warangal,C00020,Office Supplies,6647.98,816.14,4
+ORD1589,2025-05-01,Telangana,Warangal,C00073,Office Supplies,4003.95,547.36,2
+ORD1590,2025-05-01,Telangana,Warangal,C00042,Furniture,8960.2,966.56,7
+ORD1591,2025-05-01,Telangana,Warangal,C00042,Technology,7577.82,680.6,1
+ORD1592,2025-06-01,Telangana,Warangal,C00059,Technology,7406.85,1378.5,6
+ORD1593,2025-06-01,Telangana,Warangal,C00009,Office Supplies,8519.37,1628.7,1
+ORD1594,2025-06-01,Telangana,Warangal,C00005,Office Supplies,4107.98,499.51,6
+ORD1595,2025-06-01,Telangana,Warangal,C00072,Home & Lifestyle,3895.34,686.73,5
+ORD1596,2025-06-01,Telangana,Warangal,C00033,Office Supplies,2909.63,278.34,4
+ORD1597,2025-07-01,Telangana,Warangal,C00016,Office Supplies,5915.1,955.0,1
+ORD1598,2025-07-01,Telangana,Warangal,C00004,Furniture,6596.22,1079.34,3
+ORD1599,2025-07-01,Telangana,Warangal,C00052,Office Supplies,9187.28,1804.74,6
+ORD1600,2025-07-01,Telangana,Warangal,C00049,Office Supplies,5975.37,515.02,1
+ORD1601,2025-07-01,Telangana,Warangal,C00022,Office Supplies,1757.85,314.04,3
+ORD1602,2025-08-01,Telangana,Warangal,C00032,Technology,4364.22,883.28,5
+ORD1603,2025-08-01,Telangana,Warangal,C00030,Office Supplies,6630.16,937.5,5
+ORD1604,2025-08-01,Telangana,Warangal,C00066,Office Supplies,7613.95,981.57,7
+ORD1605,2025-08-01,Telangana,Warangal,C00026,Technology,11574.61,1501.71,1
+ORD1606,2025-08-01,Telangana,Warangal,C00072,Office Supplies,13501.75,1173.57,7
+ORD1607,2025-01-01,Kerala,Kochi,C00046,Home & Lifestyle,12065.17,2335.83,6
+ORD1608,2025-01-01,Kerala,Kochi,C00109,Technology,5148.97,1150.57,2
+ORD1609,2025-01-01,Kerala,Kochi,C00055,Technology,11162.14,2359.53,5
+ORD1610,2025-01-01,Kerala,Kochi,C00071,Office Supplies,14543.25,2924.82,5
+ORD1611,2025-01-01,Kerala,Kochi,C00068,Technology,9885.24,2195.31,4
+ORD1612,2025-01-01,Kerala,Kochi,C00112,Technology,10098.81,2226.35,5
+ORD1613,2025-02-01,Kerala,Kochi,C00008,Office Supplies,10359.84,1420.98,4
+ORD1614,2025-02-01,Kerala,Kochi,C00118,Technology,4512.63,919.96,1
+ORD1615,2025-02-01,Kerala,Kochi,C00049,Technology,5955.82,621.91,2
+ORD1616,2025-02-01,Kerala,Kochi,C00048,Office Supplies,9493.94,1615.73,2
+ORD1617,2025-02-01,Kerala,Kochi,C00040,Technology,8627.49,1849.72,7
+ORD1618,2025-02-01,Kerala,Kochi,C00128,Office Supplies,2510.62,432.51,6
+ORD1619,2025-02-01,Kerala,Kochi,C00070,Technology,12487.29,2044.13,5
+ORD1620,2025-02-01,Kerala,Kochi,C00024,Furniture,7517.75,1139.37,6
+ORD1621,2025-02-01,Kerala,Kochi,C00043,Furniture,11349.69,1248.15,4
+ORD1622,2025-03-01,Kerala,Kochi,C00072,Furniture,17804.81,1738.97,5
+ORD1623,2025-03-01,Kerala,Kochi,C00044,Furniture,19089.75,2861.26,1
+ORD1624,2025-03-01,Kerala,Kochi,C00087,Home & Lifestyle,11442.33,2069.27,7
+ORD1625,2025-03-01,Kerala,Kochi,C00004,Technology,18707.12,1402.27,6
+ORD1626,2025-03-01,Kerala,Kochi,C00084,Office Supplies,21101.27,3221.15,5
+ORD1627,2025-04-01,Kerala,Kochi,C00044,Technology,13728.07,2399.66,3
+ORD1628,2025-04-01,Kerala,Kochi,C00011,Technology,7039.33,1338.61,7
+ORD1629,2025-04-01,Kerala,Kochi,C00065,Office Supplies,3758.2,682.02,6
+ORD1630,2025-04-01,Kerala,Kochi,C00109,Technology,10335.21,766.49,7
+ORD1631,2025-04-01,Kerala,Kochi,C00039,Technology,10740.31,758.51,6
+ORD1632,2025-04-01,Kerala,Kochi,C00082,Furniture,7169.22,1019.28,4
+ORD1633,2025-04-01,Kerala,Kochi,C00012,Office Supplies,9174.42,1600.12,3
+ORD1634,2025-04-01,Kerala,Kochi,C00117,Furniture,6226.08,524.22,1
+ORD1635,2025-05-01,Kerala,Kochi,C00055,Home & Lifestyle,13534.27,1837.85,6
+ORD1636,2025-05-01,Kerala,Kochi,C00091,Furniture,11489.5,862.32,1
+ORD1637,2025-05-01,Kerala,Kochi,C00020,Office Supplies,4919.54,868.63,1
+ORD1638,2025-05-01,Kerala,Kochi,C00048,Home & Lifestyle,9980.34,1485.61,3
+ORD1639,2025-05-01,Kerala,Kochi,C00105,Technology,3503.09,355.9,3
+ORD1640,2025-05-01,Kerala,Kochi,C00117,Home & Lifestyle,13062.61,2748.32,7
+ORD1641,2025-06-01,Kerala,Kochi,C00048,Home & Lifestyle,5336.75,734.33,2
+ORD1642,2025-06-01,Kerala,Kochi,C00097,Furniture,8994.64,976.91,4
+ORD1643,2025-06-01,Kerala,Kochi,C00135,Furniture,8252.0,1409.64,1
+ORD1644,2025-06-01,Kerala,Kochi,C00095,Furniture,5279.1,546.3,4
+ORD1645,2025-06-01,Kerala,Kochi,C00034,Technology,10287.4,1971.04,6
+ORD1646,2025-06-01,Kerala,Kochi,C00134,Home & Lifestyle,10355.72,2185.67,5
+ORD1647,2025-06-01,Kerala,Kochi,C00046,Office Supplies,9396.03,1930.09,6
+ORD1648,2025-06-01,Kerala,Kochi,C00010,Furniture,9626.29,1820.65,7
+ORD1649,2025-06-01,Kerala,Kochi,C00010,Home & Lifestyle,8521.57,1367.5,4
+ORD1650,2025-07-01,Kerala,Kochi,C00015,Technology,14704.39,1962.28,7
+ORD1651,2025-07-01,Kerala,Kochi,C00054,Technology,7008.36,1394.18,3
+ORD1652,2025-07-01,Kerala,Kochi,C00121,Technology,5563.74,805.43,3
+ORD1653,2025-07-01,Kerala,Kochi,C00083,Furniture,8692.58,1264.78,3
+ORD1654,2025-07-01,Kerala,Kochi,C00079,Office Supplies,13101.26,2631.44,5
+ORD1655,2025-07-01,Kerala,Kochi,C00101,Furniture,7723.03,1595.45,2
+ORD1656,2025-07-01,Kerala,Kochi,C00021,Office Supplies,9482.89,1785.32,3
+ORD1657,2025-08-01,Kerala,Kochi,C00101,Technology,12017.28,2665.23,5
+ORD1658,2025-08-01,Kerala,Kochi,C00053,Home & Lifestyle,16100.81,3380.79,3
+ORD1659,2025-08-01,Kerala,Kochi,C00025,Home & Lifestyle,10386.41,1380.65,2
+ORD1660,2025-08-01,Kerala,Kochi,C00127,Office Supplies,13955.82,1842.98,7
+ORD1661,2025-08-01,Kerala,Kochi,C00099,Office Supplies,17294.12,3680.14,6
+ORD1662,2025-08-01,Kerala,Kochi,C00042,Technology,12799.13,2886.45,2
+ORD1663,2025-01-01,Kerala,Thiruvananthapuram,C00028,Technology,11806.72,2452.14,7
+ORD1664,2025-01-01,Kerala,Thiruvananthapuram,C00025,Office Supplies,9012.57,648.39,3
+ORD1665,2025-01-01,Kerala,Thiruvananthapuram,C00062,Office Supplies,12879.31,1633.68,5
+ORD1666,2025-01-01,Kerala,Thiruvananthapuram,C00046,Technology,5865.76,1147.07,3
+ORD1667,2025-01-01,Kerala,Thiruvananthapuram,C00016,Furniture,10186.86,717.49,5
+ORD1668,2025-02-01,Kerala,Thiruvananthapuram,C00022,Furniture,7888.59,1132.85,4
+ORD1669,2025-02-01,Kerala,Thiruvananthapuram,C00088,Office Supplies,14204.65,2301.82,2
+ORD1670,2025-02-01,Kerala,Thiruvananthapuram,C00109,Home & Lifestyle,13168.91,2533.3,1
+ORD1671,2025-02-01,Kerala,Thiruvananthapuram,C00095,Office Supplies,4711.66,470.53,3
+ORD1672,2025-02-01,Kerala,Thiruvananthapuram,C00085,Technology,13336.84,2478.54,4
+ORD1673,2025-02-01,Kerala,Thiruvananthapuram,C00059,Technology,9136.34,1805.37,6
+ORD1674,2025-03-01,Kerala,Thiruvananthapuram,C00096,Office Supplies,7249.45,1116.52,4
+ORD1675,2025-03-01,Kerala,Thiruvananthapuram,C00072,Home & Lifestyle,8000.14,964.2,1
+ORD1676,2025-03-01,Kerala,Thiruvananthapuram,C00008,Home & Lifestyle,6659.57,1185.77,1
+ORD1677,2025-03-01,Kerala,Thiruvananthapuram,C00093,Home & Lifestyle,6849.13,1355.59,2
+ORD1678,2025-03-01,Kerala,Thiruvananthapuram,C00098,Technology,6067.15,769.05,5
+ORD1679,2025-03-01,Kerala,Thiruvananthapuram,C00072,Office Supplies,6460.6,592.02,4
+ORD1680,2025-03-01,Kerala,Thiruvananthapuram,C00013,Technology,6586.64,831.4,3
+ORD1681,2025-03-01,Kerala,Thiruvananthapuram,C00024,Office Supplies,5008.1,782.6,5
+ORD1682,2025-03-01,Kerala,Thiruvananthapuram,C00103,Furniture,10041.12,823.6,4
+ORD1683,2025-04-01,Kerala,Thiruvananthapuram,C00025,Home & Lifestyle,5921.21,1008.28,7
+ORD1684,2025-04-01,Kerala,Thiruvananthapuram,C00094,Office Supplies,6451.32,1481.97,3
+ORD1685,2025-04-01,Kerala,Thiruvananthapuram,C00002,Technology,8511.01,757.85,4
+ORD1686,2025-04-01,Kerala,Thiruvananthapuram,C00031,Furniture,9706.88,964.95,2
+ORD1687,2025-04-01,Kerala,Thiruvananthapuram,C00100,Technology,8749.45,668.38,2
+ORD1688,2025-04-01,Kerala,Thiruvananthapuram,C00049,Office Supplies,7265.71,1202.3,1
+ORD1689,2025-04-01,Kerala,Thiruvananthapuram,C00029,Home & Lifestyle,7773.6,1388.86,4
+ORD1690,2025-04-01,Kerala,Thiruvananthapuram,C00068,Home & Lifestyle,3227.09,607.51,1
+ORD1691,2025-05-01,Kerala,Thiruvananthapuram,C00052,Technology,8608.9,1616.9,1
+ORD1692,2025-05-01,Kerala,Thiruvananthapuram,C00025,Furniture,14074.28,2846.18,6
+ORD1693,2025-05-01,Kerala,Thiruvananthapuram,C00076,Office Supplies,10588.61,1199.43,4
+ORD1694,2025-05-01,Kerala,Thiruvananthapuram,C00041,Technology,9468.48,1318.77,4
+ORD1695,2025-05-01,Kerala,Thiruvananthapuram,C00049,Technology,8732.01,1432.5,7
+ORD1696,2025-06-01,Kerala,Thiruvananthapuram,C00065,Office Supplies,9366.94,1225.55,1
+ORD1697,2025-06-01,Kerala,Thiruvananthapuram,C00031,Home & Lifestyle,13936.5,2665.86,4
+ORD1698,2025-06-01,Kerala,Thiruvananthapuram,C00031,Office Supplies,12756.71,2419.26,7
+ORD1699,2025-06-01,Kerala,Thiruvananthapuram,C00001,Furniture,8532.16,1030.99,4
+ORD1700,2025-06-01,Kerala,Thiruvananthapuram,C00058,Furniture,12350.5,1675.6,1
+ORD1701,2025-06-01,Kerala,Thiruvananthapuram,C00072,Home & Lifestyle,9671.52,1638.68,4
+ORD1702,2025-07-01,Kerala,Thiruvananthapuram,C00051,Technology,3368.21,352.61,1
+ORD1703,2025-07-01,Kerala,Thiruvananthapuram,C00031,Furniture,5115.09,358.87,1
+ORD1704,2025-07-01,Kerala,Thiruvananthapuram,C00018,Technology,7839.73,961.56,4
+ORD1705,2025-07-01,Kerala,Thiruvananthapuram,C00061,Technology,6842.2,1509.52,3
+ORD1706,2025-07-01,Kerala,Thiruvananthapuram,C00012,Technology,5981.08,1357.73,4
+ORD1707,2025-07-01,Kerala,Thiruvananthapuram,C00068,Office Supplies,11394.81,958.88,3
+ORD1708,2025-07-01,Kerala,Thiruvananthapuram,C00108,Technology,4157.09,570.41,1
+ORD1709,2025-07-01,Kerala,Thiruvananthapuram,C00043,Home & Lifestyle,6700.65,1538.01,4
+ORD1710,2025-07-01,Kerala,Thiruvananthapuram,C00042,Office Supplies,8495.54,672.98,3
+ORD1711,2025-08-01,Kerala,Thiruvananthapuram,C00044,Office Supplies,5044.72,783.66,4
+ORD1712,2025-08-01,Kerala,Thiruvananthapuram,C00017,Furniture,5900.47,643.5,5
+ORD1713,2025-08-01,Kerala,Thiruvananthapuram,C00029,Technology,4517.56,1038.6,6
+ORD1714,2025-08-01,Kerala,Thiruvananthapuram,C00062,Technology,5517.86,439.21,1
+ORD1715,2025-08-01,Kerala,Thiruvananthapuram,C00019,Office Supplies,4597.39,590.44,5
+ORD1716,2025-08-01,Kerala,Thiruvananthapuram,C00038,Office Supplies,7280.29,1165.59,5
+ORD1717,2025-08-01,Kerala,Thiruvananthapuram,C00079,Office Supplies,2398.57,291.31,7
+ORD1718,2025-08-01,Kerala,Thiruvananthapuram,C00079,Technology,6464.85,1473.08,1
+ORD1719,2025-08-01,Kerala,Thiruvananthapuram,C00092,Home & Lifestyle,4498.07,518.97,2
+ORD1720,2025-01-01,Gujarat,Ahmedabad,C00059,Furniture,11569.85,2582.75,5
+ORD1721,2025-01-01,Gujarat,Ahmedabad,C00123,Technology,10827.17,1014.2,4
+ORD1722,2025-01-01,Gujarat,Ahmedabad,C00128,Office Supplies,6729.19,640.11,4
+ORD1723,2025-01-01,Gujarat,Ahmedabad,C00002,Technology,7282.13,1438.67,5
+ORD1724,2025-01-01,Gujarat,Ahmedabad,C00136,Technology,12268.09,1363.53,7
+ORD1725,2025-01-01,Gujarat,Ahmedabad,C00077,Furniture,7521.95,1217.17,7
+ORD1726,2025-01-01,Gujarat,Ahmedabad,C00026,Furniture,7989.23,723.1,2
+ORD1727,2025-01-01,Gujarat,Ahmedabad,C00131,Office Supplies,5552.72,969.64,5
+ORD1728,2025-02-01,Gujarat,Ahmedabad,C00031,Home & Lifestyle,2358.64,270.1,6
+ORD1729,2025-02-01,Gujarat,Ahmedabad,C00105,Office Supplies,14895.44,1617.75,1
+ORD1730,2025-02-01,Gujarat,Ahmedabad,C00070,Office Supplies,9941.56,1666.85,1
+ORD1731,2025-02-01,Gujarat,Ahmedabad,C00085,Home & Lifestyle,12020.55,1897.24,6
+ORD1732,2025-02-01,Gujarat,Ahmedabad,C00122,Furniture,8289.11,858.87,4
+ORD1733,2025-02-01,Gujarat,Ahmedabad,C00120,Technology,12507.19,2064.38,7
+ORD1734,2025-02-01,Gujarat,Ahmedabad,C00066,Office Supplies,13633.35,2643.6,2
+ORD1735,2025-02-01,Gujarat,Ahmedabad,C00092,Technology,13150.91,2500.43,5
+ORD1736,2025-03-01,Gujarat,Ahmedabad,C00042,Home & Lifestyle,13267.22,2410.79,4
+ORD1737,2025-03-01,Gujarat,Ahmedabad,C00040,Office Supplies,17140.33,1450.92,5
+ORD1738,2025-03-01,Gujarat,Ahmedabad,C00046,Technology,10984.4,2073.56,5
+ORD1739,2025-03-01,Gujarat,Ahmedabad,C00067,Office Supplies,14517.25,1344.39,3
+ORD1740,2025-03-01,Gujarat,Ahmedabad,C00038,Home & Lifestyle,7115.96,928.48,4
+ORD1741,2025-03-01,Gujarat,Ahmedabad,C00111,Technology,12449.79,1329.84,2
+ORD1742,2025-04-01,Gujarat,Ahmedabad,C00019,Office Supplies,8133.22,809.17,5
+ORD1743,2025-04-01,Gujarat,Ahmedabad,C00081,Furniture,6621.55,1273.69,5
+ORD1744,2025-04-01,Gujarat,Ahmedabad,C00063,Office Supplies,4537.11,652.24,4
+ORD1745,2025-04-01,Gujarat,Ahmedabad,C00045,Home & Lifestyle,14525.01,3077.11,5
+ORD1746,2025-04-01,Gujarat,Ahmedabad,C00069,Office Supplies,8932.86,1503.73,1
+ORD1747,2025-04-01,Gujarat,Ahmedabad,C00122,Office Supplies,8799.24,919.44,4
+ORD1748,2025-04-01,Gujarat,Ahmedabad,C00071,Office Supplies,9978.29,1088.79,2
+ORD1749,2025-04-01,Gujarat,Ahmedabad,C00024,Furniture,6891.88,934.21,7
+ORD1750,2025-04-01,Gujarat,Ahmedabad,C00092,Office Supplies,10468.12,760.0,2
+ORD1751,2025-05-01,Gujarat,Ahmedabad,C00135,Home & Lifestyle,17499.69,3658.39,1
+ORD1752,2025-05-01,Gujarat,Ahmedabad,C00127,Furniture,3616.55,605.44,6
+ORD1753,2025-05-01,Gujarat,Ahmedabad,C00038,Technology,18886.82,3314.45,3
+ORD1754,2025-05-01,Gujarat,Ahmedabad,C00110,Office Supplies,14050.3,1444.96,4
+ORD1755,2025-05-01,Gujarat,Ahmedabad,C00064,Office Supplies,11905.68,2499.86,2
+ORD1756,2025-05-01,Gujarat,Ahmedabad,C00129,Home & Lifestyle,6253.38,903.49,7
+ORD1757,2025-05-01,Gujarat,Ahmedabad,C00007,Technology,9970.94,1109.07,2
+ORD1758,2025-06-01,Gujarat,Ahmedabad,C00132,Technology,10651.32,2042.22,7
+ORD1759,2025-06-01,Gujarat,Ahmedabad,C00041,Office Supplies,8734.43,1514.8,5
+ORD1760,2025-06-01,Gujarat,Ahmedabad,C00062,Home & Lifestyle,15486.28,1716.34,2
+ORD1761,2025-06-01,Gujarat,Ahmedabad,C00053,Office Supplies,21014.55,3597.51,5
+ORD1762,2025-06-01,Gujarat,Ahmedabad,C00022,Office Supplies,15790.86,1794.69,2
+ORD1763,2025-07-01,Gujarat,Ahmedabad,C00023,Furniture,11991.03,1710.74,1
+ORD1764,2025-07-01,Gujarat,Ahmedabad,C00027,Technology,6464.1,585.78,5
+ORD1765,2025-07-01,Gujarat,Ahmedabad,C00097,Home & Lifestyle,7888.12,1689.45,4
+ORD1766,2025-07-01,Gujarat,Ahmedabad,C00014,Technology,12883.56,2470.6,4
+ORD1767,2025-07-01,Gujarat,Ahmedabad,C00119,Technology,8355.63,1088.29,1
+ORD1768,2025-07-01,Gujarat,Ahmedabad,C00043,Technology,15653.19,1255.17,2
+ORD1769,2025-07-01,Gujarat,Ahmedabad,C00116,Office Supplies,4405.78,810.11,2
+ORD1770,2025-07-01,Gujarat,Ahmedabad,C00121,Technology,9222.45,1528.76,3
+ORD1771,2025-08-01,Gujarat,Ahmedabad,C00114,Technology,7774.92,631.61,1
+ORD1772,2025-08-01,Gujarat,Ahmedabad,C00120,Home & Lifestyle,15372.78,3492.03,1
+ORD1773,2025-08-01,Gujarat,Ahmedabad,C00017,Technology,16318.68,2711.0,7
+ORD1774,2025-08-01,Gujarat,Ahmedabad,C00010,Technology,9109.64,749.38,5
+ORD1775,2025-08-01,Gujarat,Ahmedabad,C00113,Home & Lifestyle,9634.45,1770.06,5
+ORD1776,2025-08-01,Gujarat,Ahmedabad,C00079,Office Supplies,10186.35,2126.1,7
+ORD1777,2025-01-01,Gujarat,Surat,C00048,Technology,8626.53,1897.17,6
+ORD1778,2025-01-01,Gujarat,Surat,C00034,Furniture,6196.57,490.96,7
+ORD1779,2025-01-01,Gujarat,Surat,C00011,Office Supplies,10708.67,995.13,5
+ORD1780,2025-01-01,Gujarat,Surat,C00038,Technology,8065.85,1278.83,4
+ORD1781,2025-01-01,Gujarat,Surat,C00091,Office Supplies,9025.62,1433.28,5
+ORD1782,2025-01-01,Gujarat,Surat,C00013,Technology,10077.08,1933.2,3
+ORD1783,2025-01-01,Gujarat,Surat,C00120,Home & Lifestyle,9547.5,2086.3,6
+ORD1784,2025-01-01,Gujarat,Surat,C00055,Technology,6733.13,589.27,7
+ORD1785,2025-02-01,Gujarat,Surat,C00082,Office Supplies,16036.37,2636.93,3
+ORD1786,2025-02-01,Gujarat,Surat,C00088,Office Supplies,10008.01,721.37,2
+ORD1787,2025-02-01,Gujarat,Surat,C00107,Furniture,15287.88,3056.03,2
+ORD1788,2025-02-01,Gujarat,Surat,C00005,Office Supplies,14684.14,2925.87,6
+ORD1789,2025-02-01,Gujarat,Surat,C00128,Technology,12992.41,1914.59,5
+ORD1790,2025-03-01,Gujarat,Surat,C00058,Technology,12405.57,1066.74,4
+ORD1791,2025-03-01,Gujarat,Surat,C00022,Technology,16078.22,1858.29,2
+ORD1792,2025-03-01,Gujarat,Surat,C00047,Furniture,15143.33,2424.06,5
+ORD1793,2025-03-01,Gujarat,Surat,C00120,Furniture,8212.64,1305.77,3
+ORD1794,2025-03-01,Gujarat,Surat,C00045,Home & Lifestyle,13778.22,2006.27,1
+ORD1795,2025-04-01,Gujarat,Surat,C00067,Technology,9134.94,693.98,4
+ORD1796,2025-04-01,Gujarat,Surat,C00036,Technology,5762.23,924.55,6
+ORD1797,2025-04-01,Gujarat,Surat,C00026,Technology,5084.64,414.32,1
+ORD1798,2025-04-01,Gujarat,Surat,C00002,Furniture,3974.09,398.22,4
+ORD1799,2025-04-01,Gujarat,Surat,C00128,Home & Lifestyle,7263.9,1623.84,6
+ORD1800,2025-04-01,Gujarat,Surat,C00041,Office Supplies,10136.42,1851.51,5
+ORD1801,2025-04-01,Gujarat,Surat,C00073,Furniture,6784.38,826.42,6
+ORD1802,2025-04-01,Gujarat,Surat,C00125,Office Supplies,8763.67,999.95,1
+ORD1803,2025-04-01,Gujarat,Surat,C00014,Technology,7659.33,1306.35,1
+ORD1804,2025-05-01,Gujarat,Surat,C00055,Technology,18210.3,2302.49,5
+ORD1805,2025-05-01,Gujarat,Surat,C00094,Office Supplies,23727.89,3509.76,1
+ORD1806,2025-05-01,Gujarat,Surat,C00126,Office Supplies,6067.84,890.0,1
+ORD1807,2025-05-01,Gujarat,Surat,C00004,Home & Lifestyle,9453.92,1048.91,7
+ORD1808,2025-05-01,Gujarat,Surat,C00130,Office Supplies,16390.65,1309.64,2
+ORD1809,2025-06-01,Gujarat,Surat,C00062,Technology,17542.92,3857.78,5
+ORD1810,2025-06-01,Gujarat,Surat,C00070,Office Supplies,16960.48,1360.83,4
+ORD1811,2025-06-01,Gujarat,Surat,C00026,Technology,9734.46,1166.15,6
+ORD1812,2025-06-01,Gujarat,Surat,C00043,Furniture,15127.54,2998.52,1
+ORD1813,2025-06-01,Gujarat,Surat,C00072,Home & Lifestyle,14442.45,2972.31,5
+ORD1814,2025-07-01,Gujarat,Surat,C00066,Technology,9988.77,1138.67,5
+ORD1815,2025-07-01,Gujarat,Surat,C00004,Technology,11696.76,1476.32,3
+ORD1816,2025-07-01,Gujarat,Surat,C00069,Home & Lifestyle,4804.87,736.7,2
+ORD1817,2025-07-01,Gujarat,Surat,C00045,Home & Lifestyle,8550.73,740.17,5
+ORD1818,2025-07-01,Gujarat,Surat,C00066,Office Supplies,5494.15,902.91,7
+ORD1819,2025-07-01,Gujarat,Surat,C00101,Furniture,6605.59,585.1,7
+ORD1820,2025-07-01,Gujarat,Surat,C00006,Furniture,2241.61,284.71,4
+ORD1821,2025-07-01,Gujarat,Surat,C00073,Furniture,9491.3,1677.24,7
+ORD1822,2025-07-01,Gujarat,Surat,C00042,Furniture,10096.99,1670.34,1
+ORD1823,2025-08-01,Gujarat,Surat,C00090,Office Supplies,10513.01,963.08,3
+ORD1824,2025-08-01,Gujarat,Surat,C00049,Home & Lifestyle,9130.91,1888.51,4
+ORD1825,2025-08-01,Gujarat,Surat,C00002,Office Supplies,9665.89,692.28,2
+ORD1826,2025-08-01,Gujarat,Surat,C00086,Furniture,14882.25,1724.54,7
+ORD1827,2025-08-01,Gujarat,Surat,C00019,Home & Lifestyle,13164.21,1348.39,7
+ORD1828,2025-08-01,Gujarat,Surat,C00074,Office Supplies,9421.14,1321.63,5
+ORD1829,2025-01-01,Delhi,New Delhi,C00049,Technology,24524.73,5539.09,5
+ORD1830,2025-01-01,Delhi,New Delhi,C00006,Office Supplies,24811.65,2033.69,6
+ORD1831,2025-01-01,Delhi,New Delhi,C00020,Office Supplies,18993.09,1538.68,4
+ORD1832,2025-01-01,Delhi,New Delhi,C00151,Office Supplies,21511.49,4527.71,6
+ORD1833,2025-01-01,Delhi,New Delhi,C00147,Office Supplies,18113.95,2734.41,6
+ORD1834,2025-02-01,Delhi,New Delhi,C00143,Technology,16311.78,1283.76,5
+ORD1835,2025-02-01,Delhi,New Delhi,C00086,Technology,8231.75,1612.48,3
+ORD1836,2025-02-01,Delhi,New Delhi,C00129,Home & Lifestyle,22692.77,2831.22,1
+ORD1837,2025-02-01,Delhi,New Delhi,C00050,Furniture,19065.55,2947.27,5
+ORD1838,2025-02-01,Delhi,New Delhi,C00122,Home & Lifestyle,20521.94,4134.31,1
+ORD1839,2025-03-01,Delhi,New Delhi,C00102,Office Supplies,1110.68,121.8,6
+ORD1840,2025-03-01,Delhi,New Delhi,C00014,Office Supplies,7426.56,902.88,4
+ORD1841,2025-03-01,Delhi,New Delhi,C00002,Office Supplies,12058.15,1206.51,1
+ORD1842,2025-03-01,Delhi,New Delhi,C00008,Furniture,11362.52,1407.45,1
+ORD1843,2025-03-01,Delhi,New Delhi,C00123,Office Supplies,10293.13,2073.68,1
+ORD1844,2025-03-01,Delhi,New Delhi,C00125,Office Supplies,11218.95,848.32,2
+ORD1845,2025-03-01,Delhi,New Delhi,C00179,Office Supplies,7631.2,1635.89,1
+ORD1846,2025-03-01,Delhi,New Delhi,C00004,Office Supplies,18293.92,3591.63,3
+ORD1847,2025-04-01,Delhi,New Delhi,C00070,Office Supplies,14996.29,2536.69,3
+ORD1848,2025-04-01,Delhi,New Delhi,C00071,Furniture,7640.36,1071.74,3
+ORD1849,2025-04-01,Delhi,New Delhi,C00091,Office Supplies,21606.55,3423.07,4
+ORD1850,2025-04-01,Delhi,New Delhi,C00125,Home & Lifestyle,15033.96,3294.51,4
+ORD1851,2025-04-01,Delhi,New Delhi,C00053,Furniture,24311.13,4962.67,4
+ORD1852,2025-05-01,Delhi,New Delhi,C00102,Office Supplies,15570.4,1609.72,5
+ORD1853,2025-05-01,Delhi,New Delhi,C00090,Office Supplies,9865.53,2041.71,4
+ORD1854,2025-05-01,Delhi,New Delhi,C00110,Technology,8806.46,1626.81,6
+ORD1855,2025-05-01,Delhi,New Delhi,C00137,Furniture,13148.05,1791.35,7
+ORD1856,2025-05-01,Delhi,New Delhi,C00103,Technology,9615.55,1777.99,1
+ORD1857,2025-05-01,Delhi,New Delhi,C00103,Furniture,11250.86,2014.12,4
+ORD1858,2025-05-01,Delhi,New Delhi,C00051,Home & Lifestyle,12641.69,2883.19,2
+ORD1859,2025-05-01,Delhi,New Delhi,C00175,Home & Lifestyle,10357.18,1734.92,6
+ORD1860,2025-05-01,Delhi,New Delhi,C00031,Office Supplies,10333.9,1584.57,5
+ORD1861,2025-06-01,Delhi,New Delhi,C00152,Furniture,10213.26,1421.4,1
+ORD1862,2025-06-01,Delhi,New Delhi,C00123,Technology,8595.54,1267.86,1
+ORD1863,2025-06-01,Delhi,New Delhi,C00088,Technology,4728.96,455.4,1
+ORD1864,2025-06-01,Delhi,New Delhi,C00113,Office Supplies,14872.66,2450.25,5
+ORD1865,2025-06-01,Delhi,New Delhi,C00147,Furniture,9240.78,1451.32,2
+ORD1866,2025-06-01,Delhi,New Delhi,C00098,Technology,5616.57,816.38,7
+ORD1867,2025-06-01,Delhi,New Delhi,C00076,Home & Lifestyle,14541.53,3000.13,4
+ORD1868,2025-06-01,Delhi,New Delhi,C00083,Office Supplies,4849.0,742.27,7
+ORD1869,2025-06-01,Delhi,New Delhi,C00051,Office Supplies,5636.35,1229.48,3
+ORD1870,2025-07-01,Delhi,New Delhi,C00113,Office Supplies,17734.1,2671.27,1
+ORD1871,2025-07-01,Delhi,New Delhi,C00163,Technology,17034.65,3406.09,6
+ORD1872,2025-07-01,Delhi,New Delhi,C00155,Furniture,15998.18,1905.12,2
+ORD1873,2025-07-01,Delhi,New Delhi,C00138,Technology,7661.28,1082.67,2
+ORD1874,2025-07-01,Delhi,New Delhi,C00059,Furniture,19032.05,2113.85,6
+ORD1875,2025-07-01,Delhi,New Delhi,C00135,Technology,11865.23,2334.17,5
+ORD1876,2025-07-01,Delhi,New Delhi,C00073,Office Supplies,15582.19,3087.05,7
+ORD1877,2025-08-01,Delhi,New Delhi,C00021,Office Supplies,17238.58,3423.95,4
+ORD1878,2025-08-01,Delhi,New Delhi,C00011,Home & Lifestyle,8030.82,619.21,3
+ORD1879,2025-08-01,Delhi,New Delhi,C00086,Home & Lifestyle,14358.22,3190.46,7
+ORD1880,2025-08-01,Delhi,New Delhi,C00043,Furniture,14699.54,2207.77,4
+ORD1881,2025-08-01,Delhi,New Delhi,C00178,Home & Lifestyle,15201.68,1412.41,2
+ORD1882,2025-08-01,Delhi,New Delhi,C00045,Technology,22841.03,3996.44,2
+ORD1883,2025-01-01,West Bengal,Kolkata,C00046,Office Supplies,11551.34,1922.25,5
+ORD1884,2025-01-01,West Bengal,Kolkata,C00096,Furniture,13407.72,1626.27,2
+ORD1885,2025-01-01,West Bengal,Kolkata,C00134,Office Supplies,10660.27,1515.32,2
+ORD1886,2025-01-01,West Bengal,Kolkata,C00116,Office Supplies,13408.01,2837.48,2
+ORD1887,2025-01-01,West Bengal,Kolkata,C00093,Office Supplies,9403.76,818.34,6
+ORD1888,2025-01-01,West Bengal,Kolkata,C00134,Office Supplies,14273.78,2344.37,3
+ORD1889,2025-02-01,West Bengal,Kolkata,C00079,Technology,18848.91,2931.02,6
+ORD1890,2025-02-01,West Bengal,Kolkata,C00090,Technology,17189.75,1688.61,2
+ORD1891,2025-02-01,West Bengal,Kolkata,C00061,Office Supplies,8370.94,1107.42,1
+ORD1892,2025-02-01,West Bengal,Kolkata,C00038,Home & Lifestyle,17843.27,1849.11,2
+ORD1893,2025-02-01,West Bengal,Kolkata,C00126,Technology,17883.4,1489.15,3
+ORD1894,2025-03-01,West Bengal,Kolkata,C00022,Furniture,10131.4,802.07,2
+ORD1895,2025-03-01,West Bengal,Kolkata,C00030,Home & Lifestyle,10923.61,1952.18,3
+ORD1896,2025-03-01,West Bengal,Kolkata,C00034,Furniture,17329.87,1569.64,7
+ORD1897,2025-03-01,West Bengal,Kolkata,C00053,Office Supplies,17253.73,2894.0,6
+ORD1898,2025-03-01,West Bengal,Kolkata,C00041,Furniture,8410.27,1770.62,3
+ORD1899,2025-03-01,West Bengal,Kolkata,C00045,Office Supplies,11822.2,928.44,1
+ORD1900,2025-03-01,West Bengal,Kolkata,C00102,Technology,8327.53,1231.87,1
+ORD1901,2025-04-01,West Bengal,Kolkata,C00106,Furniture,7730.29,1301.95,1
+ORD1902,2025-04-01,West Bengal,Kolkata,C00049,Technology,6490.67,550.16,3
+ORD1903,2025-04-01,West Bengal,Kolkata,C00109,Office Supplies,17496.54,2062.94,4
+ORD1904,2025-04-01,West Bengal,Kolkata,C00082,Technology,5506.91,891.29,1
+ORD1905,2025-04-01,West Bengal,Kolkata,C00137,Technology,16071.37,1976.85,5
+ORD1906,2025-05-01,West Bengal,Kolkata,C00093,Furniture,8466.3,1767.9,2
+ORD1907,2025-05-01,West Bengal,Kolkata,C00105,Home & Lifestyle,12185.24,2514.41,7
+ORD1908,2025-05-01,West Bengal,Kolkata,C00115,Office Supplies,14907.49,3272.93,5
+ORD1909,2025-05-01,West Bengal,Kolkata,C00066,Office Supplies,11314.2,2332.6,2
+ORD1910,2025-05-01,West Bengal,Kolkata,C00060,Home & Lifestyle,12949.35,2899.38,5
+ORD1911,2025-05-01,West Bengal,Kolkata,C00035,Office Supplies,11638.72,2558.24,2
+ORD1912,2025-06-01,West Bengal,Kolkata,C00062,Office Supplies,6951.86,1571.08,5
+ORD1913,2025-06-01,West Bengal,Kolkata,C00031,Office Supplies,8684.52,1221.0,2
+ORD1914,2025-06-01,West Bengal,Kolkata,C00090,Technology,8927.83,1354.54,2
+ORD1915,2025-06-01,West Bengal,Kolkata,C00003,Office Supplies,8011.49,1684.2,1
+ORD1916,2025-06-01,West Bengal,Kolkata,C00106,Technology,8839.32,1342.21,3
+ORD1917,2025-06-01,West Bengal,Kolkata,C00105,Office Supplies,5065.16,633.2,4
+ORD1918,2025-06-01,West Bengal,Kolkata,C00067,Technology,9404.53,906.71,2
+ORD1919,2025-06-01,West Bengal,Kolkata,C00021,Furniture,13262.72,1456.12,7
+ORD1920,2025-06-01,West Bengal,Kolkata,C00111,Office Supplies,8212.46,1017.67,1
+ORD1921,2025-07-01,West Bengal,Kolkata,C00092,Office Supplies,10206.84,2284.31,3
+ORD1922,2025-07-01,West Bengal,Kolkata,C00094,Home & Lifestyle,13709.92,2037.41,4
+ORD1923,2025-07-01,West Bengal,Kolkata,C00098,Technology,11657.57,2610.05,5
+ORD1924,2025-07-01,West Bengal,Kolkata,C00012,Home & Lifestyle,8840.98,938.83,3
+ORD1925,2025-07-01,West Bengal,Kolkata,C00073,Home & Lifestyle,7092.93,641.63,7
+ORD1926,2025-07-01,West Bengal,Kolkata,C00049,Office Supplies,8875.24,1082.45,1
+ORD1927,2025-08-01,West Bengal,Kolkata,C00115,Office Supplies,13718.21,2384.58,2
+ORD1928,2025-08-01,West Bengal,Kolkata,C00068,Furniture,13694.05,992.72,6
+ORD1929,2025-08-01,West Bengal,Kolkata,C00038,Furniture,18091.91,1324.75,2
+ORD1930,2025-08-01,West Bengal,Kolkata,C00007,Office Supplies,14621.78,3212.54,2
+ORD1931,2025-08-01,West Bengal,Kolkata,C00036,Office Supplies,13916.27,2230.1,6
+ORD1932,2025-01-01,Uttar Pradesh,Lucknow,C00008,Furniture,11122.63,1539.93,1
+ORD1933,2025-01-01,Uttar Pradesh,Lucknow,C00033,Office Supplies,19809.05,3822.41,3
+ORD1934,2025-01-01,Uttar Pradesh,Lucknow,C00073,Office Supplies,8512.82,1580.57,3
+ORD1935,2025-01-01,Uttar Pradesh,Lucknow,C00063,Technology,4786.83,1051.65,5
+ORD1936,2025-01-01,Uttar Pradesh,Lucknow,C00072,Furniture,19654.53,2676.92,4
+ORD1937,2025-01-01,Uttar Pradesh,Lucknow,C00055,Furniture,7703.2,1384.22,7
+ORD1938,2025-02-01,Uttar Pradesh,Lucknow,C00088,Furniture,15281.63,2641.22,6
+ORD1939,2025-02-01,Uttar Pradesh,Lucknow,C00060,Office Supplies,11611.07,2173.26,5
+ORD1940,2025-02-01,Uttar Pradesh,Lucknow,C00074,Technology,10393.91,1432.72,5
+ORD1941,2025-02-01,Uttar Pradesh,Lucknow,C00059,Furniture,11935.48,1988.67,2
+ORD1942,2025-02-01,Uttar Pradesh,Lucknow,C00031,Home & Lifestyle,15972.02,2922.86,2
+ORD1943,2025-03-01,Uttar Pradesh,Lucknow,C00010,Furniture,9935.34,1769.94,1
+ORD1944,2025-03-01,Uttar Pradesh,Lucknow,C00040,Home & Lifestyle,6081.32,974.28,1
+ORD1945,2025-03-01,Uttar Pradesh,Lucknow,C00030,Office Supplies,9803.89,1267.65,6
+ORD1946,2025-03-01,Uttar Pradesh,Lucknow,C00024,Technology,14015.12,3221.33,5
+ORD1947,2025-03-01,Uttar Pradesh,Lucknow,C00048,Technology,13888.33,1016.58,6
+ORD1948,2025-03-01,Uttar Pradesh,Lucknow,C00049,Office Supplies,7625.61,1403.58,7
+ORD1949,2025-03-01,Uttar Pradesh,Lucknow,C00054,Home & Lifestyle,10515.47,2396.5,1
+ORD1950,2025-04-01,Uttar Pradesh,Lucknow,C00096,Technology,6056.84,1066.79,7
+ORD1951,2025-04-01,Uttar Pradesh,Lucknow,C00056,Office Supplies,8998.44,1522.65,4
+ORD1952,2025-04-01,Uttar Pradesh,Lucknow,C00086,Furniture,6554.42,660.49,3
+ORD1953,2025-04-01,Uttar Pradesh,Lucknow,C00050,Home & Lifestyle,5587.48,865.25,2
+ORD1954,2025-04-01,Uttar Pradesh,Lucknow,C00013,Office Supplies,5123.98,1081.15,3
+ORD1955,2025-04-01,Uttar Pradesh,Lucknow,C00061,Home & Lifestyle,6099.3,890.04,4
+ORD1956,2025-04-01,Uttar Pradesh,Lucknow,C00094,Furniture,6301.71,748.55,7
+ORD1957,2025-04-01,Uttar Pradesh,Lucknow,C00047,Office Supplies,7299.69,1013.78,4
+ORD1958,2025-04-01,Uttar Pradesh,Lucknow,C00057,Home & Lifestyle,11620.38,2529.42,2
+ORD1959,2025-05-01,Uttar Pradesh,Lucknow,C00024,Office Supplies,13346.02,2703.69,1
+ORD1960,2025-05-01,Uttar Pradesh,Lucknow,C00016,Home & Lifestyle,11510.35,1885.14,2
+ORD1961,2025-05-01,Uttar Pradesh,Lucknow,C00059,Technology,19725.22,2212.54,4
+ORD1962,2025-05-01,Uttar Pradesh,Lucknow,C00040,Office Supplies,23340.65,1981.97,3
+ORD1963,2025-05-01,Uttar Pradesh,Lucknow,C00009,Technology,9182.48,1536.49,6
+ORD1964,2025-06-01,Uttar Pradesh,Lucknow,C00025,Technology,7526.75,1581.52,7
+ORD1965,2025-06-01,Uttar Pradesh,Lucknow,C00099,Furniture,7260.35,1605.26,3
+ORD1966,2025-06-01,Uttar Pradesh,Lucknow,C00087,Technology,5222.58,1192.07,6
+ORD1967,2025-06-01,Uttar Pradesh,Lucknow,C00016,Technology,13481.18,1624.29,7
+ORD1968,2025-06-01,Uttar Pradesh,Lucknow,C00061,Office Supplies,10206.77,1277.67,1
+ORD1969,2025-07-01,Uttar Pradesh,Lucknow,C00011,Furniture,8798.23,1224.14,1
+ORD1970,2025-07-01,Uttar Pradesh,Lucknow,C00017,Home & Lifestyle,11171.08,1714.78,6
+ORD1971,2025-07-01,Uttar Pradesh,Lucknow,C00023,Technology,14354.6,1130.62,5
+ORD1972,2025-07-01,Uttar Pradesh,Lucknow,C00017,Furniture,8765.0,736.04,5
+ORD1973,2025-07-01,Uttar Pradesh,Lucknow,C00051,Office Supplies,5376.41,696.42,2
+ORD1974,2025-07-01,Uttar Pradesh,Lucknow,C00009,Technology,4749.53,1085.13,4
+ORD1975,2025-08-01,Uttar Pradesh,Lucknow,C00102,Furniture,8228.94,1002.05,7
+ORD1976,2025-08-01,Uttar Pradesh,Lucknow,C00001,Technology,3121.78,444.89,2
+ORD1977,2025-08-01,Uttar Pradesh,Lucknow,C00083,Technology,4426.79,562.82,3
+ORD1978,2025-08-01,Uttar Pradesh,Lucknow,C00109,Technology,5702.94,567.23,6
+ORD1979,2025-08-01,Uttar Pradesh,Lucknow,C00008,Technology,6063.03,1018.32,4
+ORD1980,2025-08-01,Uttar Pradesh,Lucknow,C00033,Technology,7507.71,577.2,2
+ORD1981,2025-08-01,Uttar Pradesh,Lucknow,C00049,Office Supplies,6806.05,969.48,4
+ORD1982,2025-08-01,Uttar Pradesh,Lucknow,C00111,Office Supplies,3537.5,357.08,1
+ORD1983,2025-08-01,Uttar Pradesh,Lucknow,C00048,Home & Lifestyle,7571.48,1677.1,3
+ORD1984,2025-01-01,Uttar Pradesh,Kanpur,C00058,Office Supplies,9399.4,2019.27,3
+ORD1985,2025-01-01,Uttar Pradesh,Kanpur,C00045,Furniture,6972.07,1097.28,6
+ORD1986,2025-01-01,Uttar Pradesh,Kanpur,C00011,Furniture,8287.72,1703.07,4
+ORD1987,2025-01-01,Uttar Pradesh,Kanpur,C00034,Home & Lifestyle,2305.2,439.28,5
+ORD1988,2025-01-01,Uttar Pradesh,Kanpur,C00012,Home & Lifestyle,12049.59,1344.35,5
+ORD1989,2025-01-01,Uttar Pradesh,Kanpur,C00022,Technology,8926.04,1649.56,4
+ORD1990,2025-01-01,Uttar Pradesh,Kanpur,C00084,Office Supplies,5306.65,752.35,5
+ORD1991,2025-02-01,Uttar Pradesh,Kanpur,C00028,Furniture,4429.98,590.16,6
+ORD1992,2025-02-01,Uttar Pradesh,Kanpur,C00038,Home & Lifestyle,3404.16,326.28,6
+ORD1993,2025-02-01,Uttar Pradesh,Kanpur,C00040,Technology,5604.15,644.54,5
+ORD1994,2025-02-01,Uttar Pradesh,Kanpur,C00065,Home & Lifestyle,5737.66,762.29,5
+ORD1995,2025-02-01,Uttar Pradesh,Kanpur,C00036,Furniture,6571.7,490.59,5
+ORD1996,2025-02-01,Uttar Pradesh,Kanpur,C00072,Office Supplies,2841.32,269.92,3
+ORD1997,2025-02-01,Uttar Pradesh,Kanpur,C00083,Furniture,5988.02,1117.86,4
+ORD1998,2025-02-01,Uttar Pradesh,Kanpur,C00010,Office Supplies,3422.1,534.82,3
+ORD1999,2025-02-01,Uttar Pradesh,Kanpur,C00002,Technology,4040.63,348.11,5
+ORD2000,2025-03-01,Uttar Pradesh,Kanpur,C00068,Home & Lifestyle,3420.61,359.45,2
+ORD2001,2025-03-01,Uttar Pradesh,Kanpur,C00029,Office Supplies,10259.38,1845.46,4
+ORD2002,2025-03-01,Uttar Pradesh,Kanpur,C00080,Furniture,6794.82,1084.15,4
+ORD2003,2025-03-01,Uttar Pradesh,Kanpur,C00027,Home & Lifestyle,6377.23,1172.9,1
+ORD2004,2025-03-01,Uttar Pradesh,Kanpur,C00065,Home & Lifestyle,5653.63,686.69,5
+ORD2005,2025-03-01,Uttar Pradesh,Kanpur,C00073,Office Supplies,5885.16,1134.99,3
+ORD2006,2025-03-01,Uttar Pradesh,Kanpur,C00024,Office Supplies,2854.3,345.02,4
+ORD2007,2025-03-01,Uttar Pradesh,Kanpur,C00043,Home & Lifestyle,7117.98,1508.49,3
+ORD2008,2025-04-01,Uttar Pradesh,Kanpur,C00038,Technology,9366.73,1373.95,7
+ORD2009,2025-04-01,Uttar Pradesh,Kanpur,C00050,Home & Lifestyle,13574.77,2311.66,6
+ORD2010,2025-04-01,Uttar Pradesh,Kanpur,C00005,Office Supplies,8074.02,591.49,3
+ORD2011,2025-04-01,Uttar Pradesh,Kanpur,C00011,Home & Lifestyle,5319.8,1049.67,4
+ORD2012,2025-04-01,Uttar Pradesh,Kanpur,C00056,Office Supplies,7371.13,967.68,3
+ORD2013,2025-04-01,Uttar Pradesh,Kanpur,C00046,Technology,8875.44,1601.71,4
+ORD2014,2025-05-01,Uttar Pradesh,Kanpur,C00039,Furniture,7570.56,1104.07,6
+ORD2015,2025-05-01,Uttar Pradesh,Kanpur,C00052,Technology,6354.67,517.11,5
+ORD2016,2025-05-01,Uttar Pradesh,Kanpur,C00040,Technology,6230.3,715.47,4
+ORD2017,2025-05-01,Uttar Pradesh,Kanpur,C00076,Furniture,5690.92,624.98,5
+ORD2018,2025-05-01,Uttar Pradesh,Kanpur,C00002,Furniture,5561.09,798.17,7
+ORD2019,2025-05-01,Uttar Pradesh,Kanpur,C00085,Office Supplies,759.45,89.01,5
+ORD2020,2025-05-01,Uttar Pradesh,Kanpur,C00070,Office Supplies,8044.2,1831.96,7
+ORD2021,2025-05-01,Uttar Pradesh,Kanpur,C00058,Home & Lifestyle,7884.62,712.63,7
+ORD2022,2025-06-01,Uttar Pradesh,Kanpur,C00031,Home & Lifestyle,7352.84,637.21,4
+ORD2023,2025-06-01,Uttar Pradesh,Kanpur,C00081,Technology,3554.44,294.75,1
+ORD2024,2025-06-01,Uttar Pradesh,Kanpur,C00037,Office Supplies,7476.35,858.04,6
+ORD2025,2025-06-01,Uttar Pradesh,Kanpur,C00088,Technology,6209.75,608.56,4
+ORD2026,2025-06-01,Uttar Pradesh,Kanpur,C00079,Technology,7394.18,642.78,1
+ORD2027,2025-06-01,Uttar Pradesh,Kanpur,C00009,Office Supplies,5933.42,595.77,5
+ORD2028,2025-06-01,Uttar Pradesh,Kanpur,C00060,Furniture,6946.45,1263.44,1
+ORD2029,2025-06-01,Uttar Pradesh,Kanpur,C00022,Furniture,7783.7,1251.68,3
+ORD2030,2025-07-01,Uttar Pradesh,Kanpur,C00017,Office Supplies,11695.6,2644.88,2
+ORD2031,2025-07-01,Uttar Pradesh,Kanpur,C00061,Technology,9123.5,1126.88,4
+ORD2032,2025-07-01,Uttar Pradesh,Kanpur,C00014,Technology,6337.96,1055.35,7
+ORD2033,2025-07-01,Uttar Pradesh,Kanpur,C00016,Office Supplies,9176.54,2075.66,5
+ORD2034,2025-07-01,Uttar Pradesh,Kanpur,C00003,Office Supplies,10031.86,810.03,4
+ORD2035,2025-08-01,Uttar Pradesh,Kanpur,C00043,Home & Lifestyle,8738.52,1527.92,3
+ORD2036,2025-08-01,Uttar Pradesh,Kanpur,C00056,Home & Lifestyle,3631.42,549.82,6
+ORD2037,2025-08-01,Uttar Pradesh,Kanpur,C00047,Technology,3968.99,291.03,6
+ORD2038,2025-08-01,Uttar Pradesh,Kanpur,C00086,Home & Lifestyle,6771.58,636.35,2
+ORD2039,2025-08-01,Uttar Pradesh,Kanpur,C00014,Office Supplies,13593.01,1105.17,2
+ORD2040,2025-01-01,Rajasthan,Jaipur,C00004,Furniture,4025.35,461.47,5
+ORD2041,2025-01-01,Rajasthan,Jaipur,C00118,Home & Lifestyle,7954.44,1596.55,7
+ORD2042,2025-01-01,Rajasthan,Jaipur,C00084,Office Supplies,8434.71,1691.0,4
+ORD2043,2025-01-01,Rajasthan,Jaipur,C00097,Office Supplies,5425.83,1128.55,1
+ORD2044,2025-01-01,Rajasthan,Jaipur,C00026,Technology,8032.61,1663.38,7
+ORD2045,2025-01-01,Rajasthan,Jaipur,C00036,Office Supplies,7412.93,940.39,1
+ORD2046,2025-01-01,Rajasthan,Jaipur,C00076,Technology,8147.47,774.04,7
+ORD2047,2025-01-01,Rajasthan,Jaipur,C00111,Technology,12329.96,2056.14,2
+ORD2048,2025-01-01,Rajasthan,Jaipur,C00011,Technology,4806.83,790.16,4
+ORD2049,2025-02-01,Rajasthan,Jaipur,C00051,Furniture,2309.04,358.56,3
+ORD2050,2025-02-01,Rajasthan,Jaipur,C00037,Furniture,8523.69,1956.78,5
+ORD2051,2025-02-01,Rajasthan,Jaipur,C00039,Technology,7243.52,1148.55,3
+ORD2052,2025-02-01,Rajasthan,Jaipur,C00022,Home & Lifestyle,7304.5,1119.46,3
+ORD2053,2025-02-01,Rajasthan,Jaipur,C00108,Technology,6933.13,1172.73,6
+ORD2054,2025-02-01,Rajasthan,Jaipur,C00055,Office Supplies,11360.82,1516.81,7
+ORD2055,2025-02-01,Rajasthan,Jaipur,C00072,Office Supplies,15096.91,1199.09,6
+ORD2056,2025-02-01,Rajasthan,Jaipur,C00100,Office Supplies,8178.53,1542.73,2
+ORD2057,2025-02-01,Rajasthan,Jaipur,C00047,Home & Lifestyle,10020.74,2208.12,6
+ORD2058,2025-03-01,Rajasthan,Jaipur,C00009,Furniture,15272.56,1240.89,2
+ORD2059,2025-03-01,Rajasthan,Jaipur,C00003,Technology,10549.01,2108.28,7
+ORD2060,2025-03-01,Rajasthan,Jaipur,C00016,Technology,6784.63,729.26,4
+ORD2061,2025-03-01,Rajasthan,Jaipur,C00090,Home & Lifestyle,11635.48,2447.5,6
+ORD2062,2025-03-01,Rajasthan,Jaipur,C00064,Home & Lifestyle,8568.01,693.46,5
+ORD2063,2025-03-01,Rajasthan,Jaipur,C00081,Technology,12575.28,2271.71,7
+ORD2064,2025-04-01,Rajasthan,Jaipur,C00063,Furniture,9912.68,1078.94,3
+ORD2065,2025-04-01,Rajasthan,Jaipur,C00093,Office Supplies,9916.32,1875.7,4
+ORD2066,2025-04-01,Rajasthan,Jaipur,C00073,Furniture,5606.49,523.98,1
+ORD2067,2025-04-01,Rajasthan,Jaipur,C00088,Furniture,10009.93,1520.78,4
+ORD2068,2025-04-01,Rajasthan,Jaipur,C00011,Office Supplies,8172.18,1518.19,2
+ORD2069,2025-04-01,Rajasthan,Jaipur,C00090,Home & Lifestyle,9066.74,1391.92,2
+ORD2070,2025-04-01,Rajasthan,Jaipur,C00095,Technology,10612.93,2172.71,3
+ORD2071,2025-04-01,Rajasthan,Jaipur,C00063,Furniture,6234.36,1154.74,7
+ORD2072,2025-04-01,Rajasthan,Jaipur,C00018,Technology,6908.31,1057.17,5
+ORD2073,2025-05-01,Rajasthan,Jaipur,C00080,Furniture,7707.2,761.89,4
+ORD2074,2025-05-01,Rajasthan,Jaipur,C00093,Technology,9889.31,1954.93,6
+ORD2075,2025-05-01,Rajasthan,Jaipur,C00092,Technology,9232.28,1338.07,7
+ORD2076,2025-05-01,Rajasthan,Jaipur,C00073,Home & Lifestyle,10870.34,2282.81,6
+ORD2077,2025-05-01,Rajasthan,Jaipur,C00020,Furniture,12047.56,2274.56,2
+ORD2078,2025-05-01,Rajasthan,Jaipur,C00019,Technology,10990.24,793.89,3
+ORD2079,2025-06-01,Rajasthan,Jaipur,C00083,Furniture,10650.98,1791.23,4
+ORD2080,2025-06-01,Rajasthan,Jaipur,C00030,Office Supplies,13433.95,1341.78,2
+ORD2081,2025-06-01,Rajasthan,Jaipur,C00070,Technology,11082.62,1322.16,1
+ORD2082,2025-06-01,Rajasthan,Jaipur,C00099,Home & Lifestyle,5324.78,863.32,7
+ORD2083,2025-06-01,Rajasthan,Jaipur,C00001,Home & Lifestyle,17426.69,2046.28,4
+ORD2084,2025-07-01,Rajasthan,Jaipur,C00037,Technology,9132.78,1922.14,5
+ORD2085,2025-07-01,Rajasthan,Jaipur,C00112,Technology,14884.22,1950.07,4
+ORD2086,2025-07-01,Rajasthan,Jaipur,C00060,Office Supplies,12127.77,2483.27,4
+ORD2087,2025-07-01,Rajasthan,Jaipur,C00119,Office Supplies,12707.87,1963.07,2
+ORD2088,2025-07-01,Rajasthan,Jaipur,C00041,Technology,5544.74,428.0,5
+ORD2089,2025-07-01,Rajasthan,Jaipur,C00101,Furniture,9523.9,1165.22,2
+ORD2090,2025-08-01,Rajasthan,Jaipur,C00082,Technology,6332.2,1110.44,2
+ORD2091,2025-08-01,Rajasthan,Jaipur,C00122,Technology,8301.49,951.17,7
+ORD2092,2025-08-01,Rajasthan,Jaipur,C00003,Technology,3479.4,607.96,5
+ORD2093,2025-08-01,Rajasthan,Jaipur,C00046,Technology,9330.28,2101.38,4
+ORD2094,2025-08-01,Rajasthan,Jaipur,C00055,Office Supplies,6084.87,661.05,4
+ORD2095,2025-08-01,Rajasthan,Jaipur,C00049,Furniture,8365.3,735.61,7
+ORD2096,2025-08-01,Rajasthan,Jaipur,C00094,Office Supplies,6540.1,1347.71,3
+ORD2097,2025-08-01,Rajasthan,Jaipur,C00026,Technology,7661.31,974.64,7
+ORD2098,2025-08-01,Rajasthan,Jaipur,C00122,Furniture,4425.06,855.32,4
